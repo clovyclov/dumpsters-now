@@ -18,6 +18,8 @@ export default defineConfig({
     '/services/commercial-dumpster-rentals/': '/commercial-dumpster-rentals/',
     '/blog/dumpster-rental-plymouth-1786660942155': '/blog/dumpster-rental-plymouth-mi/',
     '/blog/dumpster-rental-plymouth-1786660942155/': '/blog/dumpster-rental-plymouth-mi/',
+    '/blog/dumpster-rental-novi-1786169060325': '/blog/novi-commercial-retail-dumpster-guide/',
+    '/blog/dumpster-rental-novi-1786169060325/': '/blog/novi-commercial-retail-dumpster-guide/',
     '/book-now-mi': '/book-online-mi/',
     '/book-now-mi/': '/book-online-mi/',
     '/rent-a-dumpster': '/book-now/',
@@ -30,7 +32,10 @@ export default defineConfig({
         !page.includes('/thank-you-mi/') &&
         !page.includes('/dumpster-rental-mi/') &&
         !page.includes('/concrete-dumpster-rental-mi/') &&
-        !page.includes('/dumpster-rental-near-you/'),
+        !page.includes('/dumpster-rental-near-you/') &&
+        !page.includes('/book-online-mi/') &&
+        !page.includes('/bot-test/') &&
+        !page.includes('/order/'),
     }),
   ],
 });

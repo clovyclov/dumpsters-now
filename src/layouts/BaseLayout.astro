@@ -1,6 +1,7 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import citiesData from '../data/cities.json';
 
 interface FaqItem {
   question: string;
@@ -96,13 +97,7 @@ const localBusinessSchema = {
     }
   ],
   "areaServed": [
-    { "@type": "City", "name": "Northville" },
-    { "@type": "City", "name": "Plymouth" },
-    { "@type": "City", "name": "Livonia" },
-    { "@type": "City", "name": "Canton" },
-    { "@type": "City", "name": "Novi" },
-    { "@type": "City", "name": "Detroit" },
-    { "@type": "City", "name": "Southfield" },
+    ...citiesData.map((c) => ({ "@type": "City", "name": c.cityName })),
     { "@type": "AdministrativeArea", "name": "Wayne County" },
     { "@type": "AdministrativeArea", "name": "Oakland County" },
     { "@type": "AdministrativeArea", "name": "Washtenaw County" },
@@ -112,6 +107,16 @@ const localBusinessSchema = {
     "@type": "OfferCatalog",
     "name": "Roll-Off Dumpster Rental Services",
     "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "10-Yard Concrete & Heavy-Fill Roll-Off Dumpster",
+          "description": "Heavy-duty roll-off bin built for broken concrete, dirt, brick, rock, and asphalt disposal."
+        },
+        "price": "525.00",
+        "priceCurrency": "USD"
+      },
       {
         "@type": "Offer",
         "itemOffered": {

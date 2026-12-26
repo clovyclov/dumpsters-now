@@ -3,8 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import QuoteFormSection from '../../components/QuoteFormSection.astro';
 import TestimonialSlider from '../../components/TestimonialSlider.astro';
 import cities from '../../data/cities.json';
-
 import pricingData from '../../data/pricing.json';
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   return cities.map((city) => ({
@@ -14,6 +14,30 @@ export async function getStaticPaths() {
 }
 
 const { city } = Astro.props;
+
+// Match nearby cities from cities.json
+const nearbyCities = (city.nearbySlugs || [])
+  .map((slug) => cities.find((c) => c.slug === slug))
+  .filter(Boolean);
+
+// Pull related blog guides for this city (fallback to core Michigan guides)
+const allPosts = await getCollection('blog', ({ data }) => new Date(data.pubDate) <= new Date());
+const cityKeyword = city.cityName.toLowerCase();
+const cityPosts = allPosts.filter(
+  (p) =>
+    p.slug.toLowerCase().includes(cityKeyword.replace(/\s+/g, '-')) ||
+    p.data.title.toLowerCase().includes(cityKeyword)
+);
+const generalGuides = allPosts.filter((p) =>
+  [
+    'michigan-dumpster-permit-rules-guide',
+    'roofing-shingle-tear-off-dumpster-rental-michigan',
+    'estate-cleanout-decluttering-dumpster-rental',
+  ].includes(p.slug)
+);
+const relatedPosts = [...cityPosts, ...generalGuides]
+  .filter((post, idx, arr) => arr.findIndex((x) => x.slug === post.slug) === idx)
+  .slice(0, 3);
 ---
 
 <BaseLayout
@@ -21,6 +45,8 @@ const { city } = Astro.props;
   description={city.metaDescription}
   canonical={`https://dumpstersnow.com/service-areas/${city.slug}/`}
   activePage="service-areas"
+  faqSchema={city.faqs || []}
+  breadcrumbName={`Dumpster Rental ${city.cityName}, MI`}
 >
   <!-- ==================== HERO SECTION ==================== -->
   <section class="hero-section">
@@ -39,52 +65,89 @@ const { city } = Astro.props;
         <ul class="hero-features">
           <li>
             <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
-            Driveway protection wood boards placed on all {city.cityName} deliveries
+            Driveway-safe rubber wheels on all {city.cityName} roll-off deliveries
           </li>
           <li>
             <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
-            Same-day & next-day dispatch across {city.cityName}, {city.state || 'MI'}
+            Same-day &amp; next-day dispatch across {city.cityName} ({city.zipCodes})
           </li>
           <li>
             <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
-            Transparent flat rates with zero surprise weight or environmental fees
+            Transparent flat rates starting at $375 with zero hidden weight fees
           </li>
         </ul>
 
-        <a href="#pricing" class="btn btn-red">View {city.cityName} Rates & Sizes</a>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#pricing" class="btn btn-red">View {city.cityName} Rates &amp; Sizes</a>
+          <a href="tel:888-870-9906" class="btn btn-green">Call (888) 870-9906</a>
+        </div>
       </div>
 
       <div class="hero-image-wrapper">
-        <img src="/assets/images/20230605_104913.webp" alt={`Roll-Off Dumpster Rental Delivery in ${city.cityName} MI`} loading="lazy" decoding="async">
+        <img src="/assets/images/20230605_104913.webp" alt={`Roll-Off Dumpster Rental Delivery in ${city.cityName} MI`} loading="eager" decoding="async">
       </div>
     </div>
   </section>
 
-  <!-- ==================== LOCAL NEIGHBORHOODS & PERMIT INFO ==================== -->
-  <section style="padding: 50px 0; background: white;">
-    <div class="container" style="max-width: 1000px;">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+  <!-- ==================== LOCAL COVERAGE, ZIPS & PERMIT INFO ==================== -->
+  <section style="padding: 55px 0; background: white;">
+    <div class="container" style="max-width: 1040px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
         <div style="background: var(--bg-light); border-radius: 12px; padding: 28px; border: 1px solid #e2e8f0;">
-          <h3 style="color: var(--navy-dark); font-size: 1.3rem; margin-bottom: 12px; font-weight: 800;">{city.cityName} Service Coverage</h3>
-          <p style="color: var(--text-dark); line-height: 1.6; font-size: 0.95rem;">
-            <strong>Areas Served:</strong> {city.neighborhoods}
+          <h2 style="color: var(--navy-dark); font-size: 1.3rem; margin-bottom: 12px; font-weight: 800;">{city.cityName} Service Coverage &amp; ZIP Codes</h2>
+          <p style="color: var(--text-dark); line-height: 1.6; font-size: 0.95rem; margin-bottom: 10px;">
+            <strong>Neighborhoods &amp; Corridors:</strong> {city.neighborhoods}
           </p>
-          <p style="color: var(--text-muted); margin-top: 10px; font-size: 0.88rem;">
-            <strong>Hub Distance:</strong> {city.hubDistance}
+          <p style="color: var(--text-dark); line-height: 1.6; font-size: 0.92rem; margin-bottom: 8px;">
+            <strong>ZIP Codes Served:</strong> {city.zipCodes} ({city.county})
+          </p>
+          <p style="color: var(--text-muted); margin: 0; font-size: 0.88rem;">
+            <strong>Distance From Northville Depot:</strong> {city.hubDistance}
           </p>
         </div>
 
         <div style="background: var(--bg-light); border-radius: 12px; padding: 28px; border: 1px solid #e2e8f0;">
-          <h3 style="color: var(--navy-dark); font-size: 1.3rem; margin-bottom: 12px; font-weight: 800;">{city.cityName} Ordinance & Placement Rules</h3>
+          <h2 style="color: var(--navy-dark); font-size: 1.3rem; margin-bottom: 12px; font-weight: 800;">{city.cityName} Permit &amp; Placement Rules</h2>
           <p style="color: var(--text-dark); line-height: 1.6; font-size: 0.95rem;">
             {city.permitInfo}
           </p>
         </div>
       </div>
 
-      <div style="margin-top: 35px; background: #f8fafc; border-radius: 12px; padding: 25px; border: 1px solid #e2e8f0; text-align: center;">
-        <h4 style="color: var(--navy-dark); font-weight: 800; font-size: 1.15rem; margin-bottom: 8px;">Recommended Dumpster Sizes for {city.cityName}:</h4>
-        <p style="color: var(--text-dark); margin: 0; font-size: 1rem;">{city.recommendedSizes}</p>
+      <div style="margin-top: 28px; background: #f8fafc; border-radius: 12px; padding: 24px 28px; border: 1px solid #e2e8f0;">
+        <h3 style="color: var(--navy-dark); font-weight: 800; font-size: 1.15rem; margin-bottom: 8px;">Recommended Dumpster Sizes for {city.cityName}</h3>
+        <p style="color: var(--text-dark); margin: 0; font-size: 0.98rem; line-height: 1.6;">{city.recommendedSizes}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCAL PROJECTS IN THIS CITY ==================== -->
+  <section style="padding: 55px 0; background: #f8fafc; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <div class="container" style="max-width: 1040px;">
+      <div class="section-header" style="margin-bottom: 30px;">
+        <div class="section-subtitle">Local Project Expertise</div>
+        <h2 class="section-title">{city.localProjectsHeading}</h2>
+        <p style="font-size: 1.02rem; color: #475569; max-width: 760px; margin: 12px auto 0; line-height: 1.6;">
+          {city.localProjectsDesc}
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+        {(city.localProjectTypes || []).map((proj) => (
+          <div style="background: #ffffff; border: 2px solid #0f172a; border-radius: 10px; padding: 20px; display: flex; align-items: flex-start; gap: 12px;">
+            <svg viewBox="0 0 512 512" style="width: 20px; height: 20px; fill: var(--green-btn); flex-shrink: 0; margin-top: 3px;"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg>
+            <span style="color: #1e293b; font-weight: 600; font-size: 0.96rem; line-height: 1.5;">{proj}</span>
+          </div>
+        ))}
+      </div>
+
+      <div style="margin-top: 26px; text-align: center; font-size: 0.95rem; color: #475569;">
+        Need a specialized bin in {city.cityName}? Explore our{' '}
+        <a href="/residential-dumpster-rentals/" style="color: var(--primary-red); font-weight: 700;">Residential</a>,{' '}
+        <a href="/commercial-dumpster-rentals/" style="color: var(--primary-red); font-weight: 700;">Commercial</a>,{' '}
+        <a href="/construction-debris-dumpster-rentals/" style="color: var(--primary-red); font-weight: 700;">Construction</a>,{' '}
+        <a href="/concrete-dumpster-rentals/" style="color: var(--primary-red); font-weight: 700;">Concrete &amp; Heavy Fill</a>, and{' '}
+        <a href="/yard-debris-dumpster-rental/" style="color: var(--primary-red); font-weight: 700;">Yard Debris</a> options.
       </div>
     </div>
   </section>
@@ -118,7 +181,7 @@ const { city } = Astro.props;
                   <li>{feature}</li>
                 ))}
               </ul>
-              <a href="/book-now/" class="btn btn-green btn-block">Rent {item.name.replace(' Dumpster', '')} →</a>
+              <a href="/book-now/" class="btn btn-green btn-block">Rent {item.name.replace(' Dumpster', '')}</a>
             </div>
           </div>
         ))}
@@ -134,13 +197,21 @@ const { city } = Astro.props;
           <img src={city.feature1Img} alt={`Dumpsters Now roll-off dumpster delivered in ${city.cityName} MI`} style="width: 100%; height: auto; display: block; object-fit: cover;" loading="lazy" decoding="async">
         </div>
         <div>
-          <span class="badge badge-outline" style="margin-bottom: 12px;">Local {city.cityName} Service</span>
+          <span class="badge badge-outline" style="margin-bottom: 12px;">{city.feature1Sub || `Local ${city.cityName} Service`}</span>
           <h2 style="font-size: 2rem; font-weight: 800; color: #0f172a; margin-bottom: 15px; line-height: 1.2;">
             {city.feature1Title}
           </h2>
-          <p style="font-size: 1.05rem; color: #475569; line-height: 1.6; margin-bottom: 20px;">
+          <p style="font-size: 1.05rem; color: #475569; line-height: 1.6; margin-bottom: 18px;">
             {city.feature1Desc}
           </p>
+          <ul style="list-style: none; padding: 0; margin: 0 0 24px 0;">
+            {(city.feature1Bullets || []).map((bullet) => (
+              <li style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-weight: 600; color: var(--navy-dark);">
+                <svg viewBox="0 0 512 512" style="width: 16px; height: 16px; fill: var(--green-btn); flex-shrink: 0;"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg>
+                <span>{bullet}</span>
+              </li>
+            ))}
+          </ul>
           <div style="display: flex; gap: 15px; flex-wrap: wrap;">
             <a href="/book-now/" class="btn btn-red">Book Online Now</a>
             <a href="tel:888-870-9906" class="btn btn-outline">Call (888) 870-9906</a>
@@ -155,7 +226,7 @@ const { city } = Astro.props;
     <div class="container">
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; align-items: center;">
         <div style="order: 2;">
-          <span class="badge badge-outline" style="margin-bottom: 12px;">Fast Delivery</span>
+          <span class="badge badge-outline" style="margin-bottom: 12px;">{city.feature2Sub || 'Fast Delivery'}</span>
           <h2 style="font-size: 2rem; font-weight: 800; color: #0f172a; margin-bottom: 15px; line-height: 1.2;">
             {city.feature2Title}
           </h2>
@@ -163,13 +234,14 @@ const { city } = Astro.props;
             {city.feature2Desc}
           </p>
           <ul style="list-style: none; padding: 0; margin: 0 0 25px 0;">
-            {city.feature2Bullets.map(bullet => (
+            {(city.feature2Bullets || []).map((bullet) => (
               <li style="display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-weight: 600; color: var(--navy-dark);">
-                <span style="color: var(--primary-green); font-weight: 800; font-size: 1.2rem;">✓</span> {bullet}
+                <svg viewBox="0 0 512 512" style="width: 16px; height: 16px; fill: var(--green-btn); flex-shrink: 0;"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg>
+                <span>{bullet}</span>
               </li>
             ))}
           </ul>
-          <a href="/book-now/" class="btn btn-green">Rent {city.cityName} Dumpster →</a>
+          <a href="/book-now/" class="btn btn-green">Rent {city.cityName} Dumpster</a>
         </div>
         <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.1);">
           <img src={city.feature2Img} alt={`Dumpsters Now delivery truck in ${city.cityName} MI`} style="width: 100%; height: auto; display: block; object-fit: cover;" loading="lazy" decoding="async">
@@ -178,8 +250,82 @@ const { city } = Astro.props;
     </div>
   </section>
 
+  <!-- ==================== CITY-SPECIFIC FAQS ==================== -->
+  {city.faqs && city.faqs.length > 0 && (
+    <section class="faq-section" style="padding: 75px 0; background-color: var(--bg-cream); border-bottom: 2px solid #e2e8f0;">
+      <div class="container" style="max-width: 860px;">
+        <div class="section-header">
+          <div class="section-subtitle">{city.cityName}, MI Questions</div>
+          <h2 class="section-title">{city.cityName} Dumpster Rental FAQs</h2>
+        </div>
+
+        <div class="faq-accordion">
+          {city.faqs.map((faq) => (
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>{faq.question}</span>
+                <span class="faq-toggle">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>{faq.answer}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
   <!-- ==================== TESTIMONIALS ==================== -->
   <TestimonialSlider />
+
+  <!-- ==================== RELATED LOCAL GUIDES & NEARBY CITIES ==================== -->
+  <section style="padding: 65px 0; background: #ffffff; border-top: 1px solid #e2e8f0;">
+    <div class="container" style="max-width: 1040px;">
+      {relatedPosts.length > 0 && (
+        <div style="margin-bottom: 45px;">
+          <div class="section-header" style="margin-bottom: 28px;">
+            <div class="section-subtitle">Local Guides &amp; Tips</div>
+            <h2 class="section-title">Helpful Dumpster Guides for {city.cityName} Projects</h2>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px;">
+            {relatedPosts.map((post) => (
+              <a href={`/blog/${post.slug}/`} style="display: block; text-decoration: none; background: #f8fafc; border: 2px solid #0f172a; border-radius: 10px; padding: 22px; transition: transform 0.15s ease;">
+                <div style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; color: var(--primary-red); margin-bottom: 8px;">{post.data.category || 'Local Guide'}</div>
+                <h3 style="font-size: 1.08rem; font-weight: 800; color: #0f172a; line-height: 1.35; margin: 0 0 10px;">{post.data.title}</h3>
+                <span style="font-size: 0.9rem; font-weight: 700; color: var(--green-btn);">Read Guide</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {nearbyCities.length > 0 && (
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 28px;">
+          <h3 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0 0 10px;">Nearby Metro Detroit Cities We Also Serve</h3>
+          <p style="font-size: 0.95rem; color: #475569; margin: 0 0 18px;">
+            Working across city lines near {city.cityName}? View flat-rate pricing and local placement rules for neighboring communities:
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+            {nearbyCities.map((nc) => (
+              <a
+                href={`/service-areas/${nc.slug}/`}
+                style="display: inline-block; padding: 9px 16px; background: #ffffff; border: 2px solid #0f172a; border-radius: 8px; color: #0f172a; font-weight: 700; font-size: 0.92rem; text-decoration: none;"
+              >
+                {nc.cityName}, MI Dumpster Rental
+              </a>
+            ))}
+            <a
+              href="/service-areas/"
+              style="display: inline-block; padding: 9px 16px; background: var(--navy-dark); border: 2px solid var(--navy-dark); border-radius: 8px; color: #ffffff; font-weight: 700; font-size: 0.92rem; text-decoration: none;"
+            >
+              View All 15 Service Areas
+            </a>
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
 
   <!-- ==================== QUOTE FORM ==================== -->
   <QuoteFormSection cityName={city.cityName} defaultCity={city.cityName} />

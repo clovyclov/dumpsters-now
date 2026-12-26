@@ -1,4 +1,6 @@
 ---
+import cities from '../data/cities.json';
+const currentYear = new Date().getFullYear();
 ---
 
 <footer class="footer">
@@ -19,17 +21,29 @@
       <a href="/residential-dumpster-rentals/">Residential Dumpster Rentals</a>
       <a href="/commercial-dumpster-rentals/">Commercial Dumpster Rentals</a>
       <a href="/construction-debris-dumpster-rentals/">Construction Debris Removal</a>
+      <a href="/concrete-dumpster-rentals/">Concrete &amp; Heavy-Fill Dumpsters</a>
       <a href="/yard-debris-dumpster-rental/">Yard Debris Dumpster Rental</a>
       <a href="/junk-removal-dumpsters/">Junk Removal Dumpster Rental</a>
-      <a href="/pricing-and-sizes/">Pricing & Sizes</a>
-      <a href="/blog/">Blog & Guides</a>
+      <a href="/pricing-and-sizes/">Pricing &amp; Sizes</a>
+      <a href="/blog/">Blog &amp; Guides</a>
       <a href="/book-now/">Book Online</a>
       <a href="/#terms">Terms</a>
       <a href="/privacy/">Privacy Policy</a>
     </div>
 
+    <div style="margin-top: 22px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.12);">
+      <div style="font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; color: #94a3b8; margin-bottom: 10px;">
+        Local Metro Detroit Service Areas
+      </div>
+      <div class="footer-links" style="margin-top: 0; font-size: 0.88rem; gap: 8px 16px;">
+        {cities.map((c) => (
+          <a href={`/service-areas/${c.slug}/`}>{c.cityName}, MI</a>
+        ))}
+      </div>
+    </div>
+
     <div class="copyright">
-      <p>©2025 Dumpsters Now. All Rights Reserved.</p>
+      <p>&copy;{currentYear} Dumpsters Now. All Rights Reserved.</p>
       <p style="margin-top: 8px; font-weight: 500;">
         Website made by <a href="https://yourwebclub.com" target="_blank" rel="noopener" style="color: #ffffff; font-weight: 700; text-decoration: underline;">Your Web Club</a>
       </p>

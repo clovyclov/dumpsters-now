@@ -1,290 +1,1015 @@
 [
   {
-    "slug": "dumpster-rental-canton-mi",
-    "cityName": "Canton",
-    "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Canton MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Canton, MI. Fast delivery across Cherry Hill, Ford Rd & Michigan Ave. Driveway protection & flat rates starting at $375.",
-    "neighborhoods": "Cherry Hill Village, Ford Road Retail Corridor, Canton Center Subdivisions, Michigan Avenue Vicinity, Warren & Joy Road Neighborhoods.",
-    "hubDistance": "10\u201314 Miles (25-Min Dispatch)",
-    "permitInfo": "Canton Charter Township permits private driveway dumpster placement without municipal permits. Most Canton HOAs request that dumpsters remain on paved driveways rather than grass or street curbings. Dumpsters Now drivers place wood planks under every roller wheel to prevent driveway scuffs.",
-    "recommendedSizes": "20-Yard for suburban garage & basement cleanouts; 30-Yard for whole-house flooring & kitchen renovations.",
-    "heroSub": "CANTON, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Canton, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Canton with flat-rate transparent pricing.",
-    "feature1Sub": "HOA-Compliant Subdivision Service",
-    "feature1Title": "Clean, Driveway-Safe Dumpsters for Canton Neighborhoods",
-    "feature1Desc": "We take pride in servicing Canton Charter Township subdivisions along Ford Road, Cherry Hill, and Canton Center Road. Our fleet is clean, freshly painted, and handled with extreme care.",
+    "slug": "dumpster-rental-northville-mi",
+    "cityName": "Northville",
+    "county": "Wayne & Oakland County",
+    "zipCodes": "48167, 48168",
+    "metaTitle": "Dumpster Rental Northville MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a dumpster in Northville, MI straight from our 7374 Chubb Rd depot. 15–40 yard driveway-safe roll-offs with flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Home of our main dispatch yard at 7374 Chubb Rd. Express same-day delivery across Downtown Northville and Northville Township.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Historic Downtown Northville, Northville Township, 7 Mile & 8 Mile Corridors, Sheldon Road, Beck Road, Five Mile Estates, and Northville Hills.",
+    "hubDistance": "0–5 Miles (Main Depot)",
+    "permitInfo": "Private driveway placement in the City of Northville and Northville Township requires no municipal permit. If a container must sit on a public roadway or alley near Historic Downtown Northville, check with Northville City Hall or the Department of Public Works for a temporary right-of-way permit.",
+    "recommendedSizes": "15-Yard for historic basement purges and bath updates; 20-Yard for roof tear-offs and kitchen remodels; 30-Yard for Northville Township home additions and estate cleanouts.",
+    "heroSub": "NORTHVILLE, MI MAIN DISPATCH DEPOT",
+    "heroTitle": "Same-Day Dumpster Rental in Northville, MI",
+    "heroDesc": "Our yard sits right at 7374 Chubb Rd in Northville, giving local homeowners and builders the fastest roll-off delivery in 48167 and 48168 with upfront flat-rate pricing.",
+    "localProjectsHeading": "Common Dumpster Projects Around Northville",
+    "localProjectsDesc": "Northville mixes century-old Victorians near Main Street with larger custom homes across Northville Township. We match truck size and placement to protect stamped concrete, brick pavers, and steep drives.",
+    "localProjectTypes": [
+      "Custom kitchen, master bath, and basement renovations in Northville Hills and 6 Mile subdivisions",
+      "Roof shingle replacements and siding tear-offs around Historic Downtown and 8 Mile",
+      "Full estate cleanouts and pre-sale downsizing along Beck Road and Sheldon Road",
+      "Concrete driveway, patio, and hardscape tear-outs requiring heavy-fill roll-offs"
+    ],
+    "feature1Sub": "Local Depot Advantage",
+    "feature1Title": "Driveway-Safe Roll-Offs Built for Northville Properties",
+    "feature1Desc": "Brick pavers, exposed aggregate, and fresh asphalt drives are common across Northville. Our containers ride on driveway-safe rubber wheels with protective placement boards available so your concrete stays clean and unmarked.",
     "feature1Bullets": [
-      "Wooden protection skids placed under every container wheel",
-      "Clean containers that comply with Canton subdivision HOA aesthetic standards",
-      "Flexible delivery time windows to accommodate your busy family schedule"
+      "Dispatched directly from 7374 Chubb Rd in Northville for rapid drop-off",
+      "Driveway-safe rubber wheels plus boards for stamped concrete and pavers",
+      "Clean, well-kept containers that meet Northville Township HOA standards"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Fast Local Canton Dispatch",
-    "feature2Title": "Same-Day & Next-Day Roll-Off Delivery Across Canton",
-    "feature2Desc": "Tackling a kitchen remodel, shingle tear-off, or basement cleanout in Canton? We offer rapid local dispatch so your project stays moving without waiting days for disposal.",
+    "feature1Img": "/assets/images/dumpstersnow-real-1.webp",
+    "feature2Sub": "Homeowner & Builder Dispatch",
+    "feature2Title": "Flexible Drop-Offs and Swap-Outs in 48167 & 48168",
+    "feature2Desc": "Whether your contractor needs a morning swap-out on a custom build off 7 Mile or you need a weekend bin for a garage cleanout near Maybury State Park, we deliver on the window you pick.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "7-day standard rental period with easy extension options",
-      "Local phone support with immediate quote confirmations"
+      "15, 20, 30, and 40-yard roll-offs plus heavy-fill bins in stock",
+      "7-day standard rental period with simple daily extensions",
+      "One flat rate covering delivery, pickup, and included tonnage"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-4.webp",
+    "nearbySlugs": [
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-novi-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-canton-mi"
+    ],
+    "faqs": [
+      {
+        "question": "How fast can you deliver a dumpster in Northville, MI?",
+        "answer": "Because our main dispatch yard is located at 7374 Chubb Rd in Northville, same-day delivery is often available across 48167 and 48168 when you call or book online in the morning."
+      },
+      {
+        "question": "Do I need a permit for a driveway dumpster in Northville?",
+        "answer": "No permit is required when the dumpster is placed entirely on your private driveway in Northville or Northville Township. Street placement in Historic Downtown requires city right-of-way approval."
+      },
+      {
+        "question": "Will a roll-off dumpster damage my Northville brick paver or concrete driveway?",
+        "answer": "Our containers use driveway-safe rubber wheels and our drivers can set protective boards underneath for paver, aggregate, or newly poured driveways."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Northville, MI?",
+        "answer": "Flat-rate rentals in Northville start at $375 for a 15-yard dumpster, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard, with delivery, pickup, and tonnage included upfront."
+      }
+    ]
   },
   {
     "slug": "dumpster-rental-plymouth-mi",
     "cityName": "Plymouth",
     "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Plymouth MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Plymouth, MI. Fast delivery across Downtown Plymouth, Old Village & Ann Arbor Trail. Driveway-safe flat rates from $375.",
-    "neighborhoods": "Downtown Plymouth, Old Village, Plymouth Township Subdivisions, Ann Arbor Trail Corridor, Sheldon Road Neighborhoods.",
-    "hubDistance": "8\u201312 Miles (20-Min Dispatch)",
-    "permitInfo": "Private driveway placements in Plymouth and Plymouth Township do not require municipal permits. For street placement in Downtown Plymouth or Old Village, a temporary obstruction permit from Plymouth City Hall may be required.",
-    "recommendedSizes": "15-Yard for historic home basement clear-outs & bathroom remodels; 20-Yard for roofing tear-offs.",
+    "zipCodes": "48170",
+    "metaTitle": "Dumpster Rental Plymouth MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Plymouth, MI (48170). Fast local delivery to Downtown Plymouth, Old Village & Plymouth Twp. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Driveway-safe roll-off dumpsters for Downtown Plymouth, Old Village, and Plymouth Township neighborhoods.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "Downtown Plymouth, Old Village, Kellogg Park Area, Plymouth Township, Ann Arbor Trail, Sheldon Road, and Five Mile Corridor.",
+    "hubDistance": "5–10 Miles (15-Min Dispatch)",
+    "permitInfo": "Private driveway placements in the City of Plymouth and Plymouth Township do not require a permit. Street placement near Downtown Plymouth or Old Village requires a temporary obstruction permit from Plymouth City Hall.",
+    "recommendedSizes": "15-Yard for Old Village basement cleanouts and tight downtown drives; 20-Yard for roofing tear-offs and kitchen remodels; 30-Yard for whole-house renovations.",
     "heroSub": "PLYMOUTH, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Plymouth, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Plymouth with flat-rate transparent pricing.",
-    "feature1Sub": "Historic & Downtown Plymouth Care",
-    "feature1Title": "Compact & Driveway-Safe Dumpsters for Plymouth Homes",
-    "feature1Desc": "Servicing historic homes and tight driveways in Downtown Plymouth and Old Village requires specialized equipment and careful placement. Our compact trucks fit easily without damaging property.",
+    "heroTitle": "Driveway-Safe Dumpster Rental in Plymouth, MI",
+    "heroDesc": "Minutes south of our Northville yard, we deliver clean, compact roll-off dumpsters throughout 48170 with transparent flat-rate pricing and zero hidden weight fees.",
+    "localProjectsHeading": "Projects We Handle Across Plymouth & Plymouth Township",
+    "localProjectsDesc": "Tighter historic driveways near Kellogg Park and Old Village require careful maneuvering, while Plymouth Township subdivisions frequently call for 20-yard and 30-yard bins for remodels and roof replacements.",
+    "localProjectTypes": [
+      "Historic bungalow kitchen, bath, and plaster tear-outs near Downtown Plymouth",
+      "Residential roof shingle and gutter replacements across 48170",
+      "Garage, attic, and estate cleanouts along Ann Arbor Trail and Lilley Road",
+      "Deck removals, fence tear-downs, and heavy yard brush clearing"
+    ],
+    "feature1Sub": "Tight-Driveway Experience",
+    "feature1Title": "Compact Placement for Downtown Plymouth & Old Village",
+    "feature1Desc": "Older Plymouth lots often have narrow driveways, mature trees, and overhead lines. Our local drivers inspect clearance before drop-off and place containers cleanly on rubber wheels so you keep access to your property.",
     "feature1Bullets": [
-      "Protective wood planks under every roller wheel",
-      "Compact footprint fits narrow driveways in Old Village & Plymouth Township",
-      "Clean, well-maintained containers suitable for high-visibility neighborhoods"
+      "Driveway-safe rubber wheels protect concrete, asphalt, and brick drives",
+      "Compact 15-yard footprint fits narrow Old Village and downtown drives",
+      "Clean, presentable roll-offs suited for tight residential streets"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Fast Local Plymouth Dispatch",
-    "feature2Title": "Same-Day & Next-Day Roll-Off Delivery Across Plymouth",
-    "feature2Desc": "Whether you are updating a bungalow near Kellog Park or clearing out a Plymouth Township garage, our team provides prompt delivery and hassle-free pickup.",
+    "feature1Img": "/assets/images/dumpstersnow-real-2.webp",
+    "feature2Sub": "Fast 48170 Dispatch",
+    "feature2Title": "Same-Day & Next-Day Roll-Off Delivery in Plymouth",
+    "feature2Desc": "Whether you are remodeling off Schoolcraft Road or clearing out a home near Hines Park, we deliver right on time and haul the bin away promptly when you finish loading.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "7-day standard rental period with easy extension options",
-      "Transparent flat rates with zero hidden fuel or weight fees"
+      "15, 20, 30, and 40-yard dumpsters ready for fast dispatch",
+      "Walk-in rear swing doors make loading heavy furniture simple",
+      "7-day rental window included with every flat-rate booking"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-5.webp",
+    "nearbySlugs": [
+      "dumpster-rental-northville-mi",
+      "dumpster-rental-canton-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-westland-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Can a dumpster fit in a narrow Old Village or Downtown Plymouth driveway?",
+        "answer": "Yes. Our 15-yard roll-off is 17 feet long by 7 feet wide and rides on rubber wheels, making it ideal for narrower historic Plymouth driveways."
+      },
+      {
+        "question": "Do I need a permit to rent a dumpster in Plymouth or Plymouth Township?",
+        "answer": "No permit is needed for private driveway placement. If the dumpster must be placed on a public street in the City of Plymouth, contact Plymouth City Hall for a temporary right-of-way permit."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Plymouth, MI?",
+        "answer": "Flat-rate pricing starts at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container, including delivery, pickup, and weight allowance."
+      },
+      {
+        "question": "Can I toss roofing shingles and old decking in the same bin?",
+        "answer": "Yes. Standard 20-yard and 30-yard dumpsters handle roofing shingles, lumber, and remodeling debris cleanly within the included weight limit."
+      }
+    ]
   },
   {
     "slug": "dumpster-rental-livonia-mi",
     "cityName": "Livonia",
     "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Livonia MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Livonia, MI. Fast delivery across 5 Mile, 6 Mile, 7 Mile & Plymouth Rd. Driveway protection & flat rates starting at $375.",
-    "neighborhoods": "5 Mile Road, 6 Mile & 7 Mile Corridors, Middlebelt & Farmington Rd Vicinity, Plymouth Road Commercial District, Greenmead Vicinity.",
-    "hubDistance": "5\u20138 Miles (15-Min Dispatch)",
-    "permitInfo": "The City of Livonia allows dumpster placement on private residential driveways without permits. Street placement requires prior authorization from the Livonia Public Works Department.",
-    "recommendedSizes": "20-Yard for standard Livonia ranch home cleanouts & roof tear-offs; 30-Yard for full home remodels.",
+    "zipCodes": "48150, 48152, 48154",
+    "metaTitle": "Dumpster Rental Livonia MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Livonia, MI (48150, 48152, 48154). Fast delivery along 5 Mile, 6 Mile, 7 Mile & Plymouth Rd. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Flat-rate dumpster rentals for Livonia ranch home cleanouts, roofing jobs, and commercial sites along I-96 and Plymouth Rd.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "5 Mile, 6 Mile & 7 Mile Corridors, Middlebelt & Farmington Roads, Plymouth Road Industrial Strip, Rosedale Gardens, and Laurel Park Area.",
+    "hubDistance": "6–10 Miles (15-Min Dispatch)",
+    "permitInfo": "The City of Livonia allows roll-off dumpsters on private residential driveways without a permit. Any placement on a public street or city right-of-way requires prior approval from the Livonia Public Works Department.",
+    "recommendedSizes": "15-Yard for garage and basement purges; 20-Yard for Livonia ranch home roof tear-offs and kitchen updates; 30-Yard for whole-home estate cleanouts and commercial build-outs.",
     "heroSub": "LIVONIA, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Livonia, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Livonia with flat-rate transparent pricing.",
-    "feature1Sub": "Rapid Hub Proximity Service",
-    "feature1Title": "Fastest Roll-Off Dumpster Delivery in Livonia",
-    "feature1Desc": "Because Livonia is right in our core service corridor, we offer lightning-fast dispatch along 5 Mile, 6 Mile, 7 Mile, and Plymouth Roads for residential and commercial jobs.",
+    "heroTitle": "Fast Roll-Off Dumpster Rental in Livonia, MI",
+    "heroDesc": "Serving 48150, 48152, and 48154 daily from our nearby Northville depot. Lock in one flat rate with driveway-safe rubber wheels and quick haul-away.",
+    "localProjectsHeading": "How Livonia Homeowners & Contractors Use Our Bins",
+    "localProjectsDesc": "Livonia's brick ranches, multi-decade family homes, and Plymouth Road commercial corridors keep our trucks running across I-96 and I-275 every day of the week.",
+    "localProjectTypes": [
+      "Full basement, garage, and estate cleanouts across Rosedale Gardens and 6 Mile",
+      "Roof tear-offs, vinyl siding jobs, and window replacements",
+      "Warehouse cleanups and commercial tenant build-outs along Plymouth Road and Schoolcraft",
+      "Broken concrete patio and driveway tear-outs with heavy-fill roll-offs"
+    ],
+    "feature1Sub": "Core I-96 Corridor Route",
+    "feature1Title": "Rapid Local Dispatch Across Every Livonia ZIP Code",
+    "feature1Desc": "Because Livonia sits right along our primary route off I-96 and 7 Mile, we deliver quickly across 48150, 48152, and 48154 without broker delays or inflated fuel surcharges.",
     "feature1Bullets": [
-      "Wood protective skids placed under every dumpster wheel",
-      "Fastest turnaround times for same-day delivery & emergency cleanups",
-      "Hassle-free 7-day rental period with transparent flat pricing"
+      "Driveway-safe rubber wheels protect Livonia concrete and asphalt driveways",
+      "Same-day and next-day drop-off for urgent cleanouts and roofers",
+      "Direct local dispatch with clear arrival windows"
     ],
     "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Livonia Home & Job Site Support",
-    "feature2Title": "Clean Containers for Suburban Livonia Neighborhoods",
-    "feature2Desc": "From ranch home basement purges to commercial roof replacements near St. Mary Mercy, Dumpsters Now delivers clean containers backed by local phone support.",
+    "feature2Sub": "Residential & Commercial Capacity",
+    "feature2Title": "Right-Sized Bins for Ranch Homes & Commercial Jobs",
+    "feature2Desc": "From clearing a 30-year basement off Farmington Road to running multi-bin swaps for a commercial renovation near Laurel Park Place, we keep your job on schedule.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "Walk-in rear double doors for easy furniture & heavy debris loading",
-      "Local phone support with instant booking confirmations"
+      "15, 20, 30, and 40-yard containers in stock year-round",
+      "Hinged rear walk-in doors for easy appliance and furniture loading",
+      "7-day standard rental period with zero surprise weight bills"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-3.webp",
+    "nearbySlugs": [
+      "dumpster-rental-northville-mi",
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-westland-mi",
+      "dumpster-rental-garden-city-mi",
+      "dumpster-rental-redford-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a dumpster in Livonia, MI?",
+        "answer": "No permit is required if the container sits completely on your private driveway. Street placement requires approval from the City of Livonia Department of Public Works."
+      },
+      {
+        "question": "Which dumpster size is best for a Livonia ranch home cleanout?",
+        "answer": "A 20-yard dumpster handles most full basement and garage cleanouts or a single-layer roof tear-off. Choose a 30-yard container for whole-house estate purges or multi-room renovations."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Livonia?",
+        "answer": "Our all-inclusive Livonia flat rates start at $375 (15-yard), $425 (20-yard), $465 (30-yard), and $550 (40-yard) with delivery, pickup, and tonnage included."
+      },
+      {
+        "question": "Do you offer commercial swap-outs along Plymouth Road and I-96?",
+        "answer": "Yes. We provide scheduled and on-demand 20, 30, and 40-yard swap-outs for Livonia contractors, warehouses, and retail build-outs."
+      }
+    ]
   },
   {
-    "slug": "dumpster-rental-northville-mi",
-    "cityName": "Northville",
-    "county": "Oakland / Wayne County",
-    "metaTitle": "Dumpster Rental Northville MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Northville, MI. Fast delivery across Historic Downtown, Northville Twp & 8 Mile Corridor. Driveway protection from $375.",
-    "neighborhoods": "Historic Downtown Northville, Northville Township Subdivisions, 8 Mile & 7 Mile Corridors, Sheldon Road & Beck Road Neighborhoods.",
-    "hubDistance": "10\u201315 Miles (25-Min Dispatch)",
-    "permitInfo": "Private driveway placement in Northville and Northville Township requires no municipal permit. Street placements in Historic Downtown require authorization from Northville City Hall.",
-    "recommendedSizes": "20-Yard for high-end home remodels & estate clear-outs; 30-Yard for whole-home additions.",
-    "heroSub": "NORTHVILLE, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Northville, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Northville with flat-rate transparent pricing.",
-    "feature1Sub": "Premium Neighborhood Protection",
-    "feature1Title": "Careful & Clean Dumpster Delivery for Northville Homes",
-    "feature1Desc": "Northville properties feature beautiful paved driveways and immaculate landscaping. We take extra steps to guarantee protective wood placement under every roller wheel.",
+    "slug": "dumpster-rental-canton-mi",
+    "cityName": "Canton",
+    "county": "Wayne County",
+    "zipCodes": "48187, 48188",
+    "metaTitle": "Dumpster Rental Canton MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Canton, MI (48187, 48188). HOA-friendly delivery across Cherry Hill, Ford Rd & Canton Center. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "HOA-compliant, driveway-safe roll-off dumpsters for Canton Township subdivisions along Ford Rd, Cherry Hill, and Michigan Ave.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Cherry Hill Village, Ford Road Corridor, Canton Center Subdivisions, Michigan Avenue, Warren & Joy Roads, and Heritage Park Area.",
+    "hubDistance": "10–14 Miles (20-Min Dispatch)",
+    "permitInfo": "Canton Charter Township permits private driveway dumpster placement with no municipal permit. Many Canton subdivisions have HOA rules requiring containers to stay on paved driveways rather than lawns or streets, and pickup promptly after completion.",
+    "recommendedSizes": "15-Yard for garage cleanouts and bathroom remodels; 20-Yard for basement purges and roofing; 30-Yard for whole-house flooring, kitchen remodels, and moving cleanouts.",
+    "heroSub": "CANTON, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "HOA-Friendly Dumpster Rental in Canton, MI",
+    "heroDesc": "Delivering clean, driveway-safe roll-off dumpsters across 48187 and 48188 with upfront flat-rate pricing, rubber wheels, and reliable pickup times.",
+    "localProjectsHeading": "Built for Canton Subdivisions & Remodels",
+    "localProjectsDesc": "Canton homeowners care about clean equipment and intact concrete drives. We run freshly maintained bins on rubber wheels so you stay in good standing with neighbors and your HOA.",
+    "localProjectTypes": [
+      "Kitchen, flooring, and finished basement remodels in Cherry Hill Village and Canton Center",
+      "Pre-move decluttering and multi-car garage cleanouts in 48187 and 48188",
+      "Shingle roof replacements, deck rebuilds, and backyard fence tear-downs",
+      "Retail strip and commercial tenant renovations along Ford Road and Michigan Ave"
+    ],
+    "feature1Sub": "Subdivision & HOA Care",
+    "feature1Title": "Clean, Driveway-Safe Bins for Canton Neighborhoods",
+    "feature1Desc": "Every truck heading into Canton Township is equipped for clean residential drops. Rubber wheels and careful positioning keep concrete drives scuff-free across Cherry Hill, Lilley Road, and Sheldon Road.",
     "feature1Bullets": [
-      "Guaranteed wooden protection skids on all Northville driveways",
-      "Clean, freshly painted roll-off containers that meet HOA guidelines",
-      "Courteous, experienced local drivers who respect your property"
+      "Driveway-safe rubber wheels plus boards for stamped or newer concrete",
+      "Clean, well-kept containers built to satisfy Canton HOA guidelines",
+      "On-time pickups so bins never linger in front of your house"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Northville Custom Home & Renovation Care",
-    "feature2Title": "Tailored Roll-Off Solutions for Northville Projects",
-    "feature2Desc": "Whether renovating a historic Victorian home in downtown Northville or building an addition in Northville Township, we provide prompt container delivery and swaps.",
+    "feature1Img": "/assets/images/dumpstersnow-real-6.webp",
+    "feature2Sub": "Fast Canton Township Dispatch",
+    "feature2Title": "Same-Day & Next-Day Delivery Across 48187 & 48188",
+    "feature2Desc": "Start your weekend cleanout or Monday remodeling demo without waiting on an out-of-state broker. Book online in two minutes or call our local team directly.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "Flexible rental schedules tailored to custom contractor timelines",
-      "Transparent flat-rate pricing with no surprise weight fees"
+      "15, 20, 30, and 40-yard roll-offs stocked locally",
+      "7-day rental period included with simple extensions",
+      "One flat rate with zero fuel or environmental surcharges"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-4.webp",
+    "nearbySlugs": [
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-westland-mi",
+      "dumpster-rental-ypsilanti-mi",
+      "dumpster-rental-northville-mi",
+      "dumpster-rental-garden-city-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do Canton Township HOAs allow roll-off dumpsters?",
+        "answer": "Most Canton HOAs allow temporary dumpsters placed cleanly on paved driveways for active cleanouts or remodels. We deliver clean containers on rubber wheels and pick up promptly when you are done."
+      },
+      {
+        "question": "Do I need a permit from Canton Township for a driveway dumpster?",
+        "answer": "No municipal permit is required when the dumpster sits entirely on your private property or driveway."
+      },
+      {
+        "question": "How much is a dumpster rental in Canton, MI?",
+        "answer": "Flat-rate pricing in Canton starts at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container, covering delivery, pickup, and weight limits."
+      },
+      {
+        "question": "Can I get a concrete or dirt dumpster delivered in Canton?",
+        "answer": "Yes. We deliver heavy-fill roll-off bins specifically for broken concrete driveways, patios, pavers, brick, and clean fill dirt across Canton."
+      }
+    ]
   },
   {
     "slug": "dumpster-rental-novi-mi",
     "cityName": "Novi",
     "county": "Oakland County",
-    "metaTitle": "Dumpster Rental Novi MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Novi, MI. Fast delivery across Twelve Oaks, Grand River, Beck Rd & 10 Mile. Driveway protection & flat rates from $375.",
-    "neighborhoods": "Twelve Oaks Corridor, Grand River Commercial Area, Beck Road & 10 Mile Subdivisions, Wixom Road Vicinity, Novi Road Corridor.",
-    "hubDistance": "12\u201316 Miles (25-Min Dispatch)",
-    "permitInfo": "The City of Novi permits private driveway placement without permits. Dumpster placement on public roadways requires a temporary street permit from the Novi Department of Public Works.",
-    "recommendedSizes": "20-Yard for retail build-outs & subdivision remodeling; 30-Yard for commercial renovations.",
+    "zipCodes": "48374, 48375, 48377",
+    "metaTitle": "Dumpster Rental Novi MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Novi, MI (48374, 48375, 48377). Fast delivery to Twelve Oaks, Grand River & Walled Lake area. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Express delivery for Novi subdivisions, Walled Lake home renovations, and commercial build-outs along Grand River Ave and Twelve Oaks.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Twelve Oaks Corridor, Grand River Avenue, Beck Road & 10 Mile, Novi Road, Wixom Road Vicinity, and Walled Lake Shoreline.",
+    "hubDistance": "6–12 Miles (15-Min Dispatch)",
+    "permitInfo": "The City of Novi allows dumpster placement on private driveways and commercial lots without a permit. Any placement on a public street requires a temporary permit through the Novi Department of Public Works.",
+    "recommendedSizes": "15-Yard for garage cleanouts and lakefront cottage updates; 20-Yard for residential roofing and kitchen remodels; 30-Yard & 40-Yard for commercial retail build-outs along Twelve Oaks and Grand River.",
     "heroSub": "NOVI, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Novi, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Novi with flat-rate transparent pricing.",
-    "feature1Sub": "Subdivision & HOA Compliant",
-    "feature1Title": "Driveway-Safe Roll-Off Containers for Novi Neighborhoods",
-    "feature1Desc": "Serving residential communities near Beck Road, 10 Mile, and Grand River Avenue with clean containers and careful driveway protection skids.",
+    "heroTitle": "Fast Roll-Off Dumpster Rental in Novi, MI",
+    "heroDesc": "Just minutes north of our Northville yard, we serve Novi homes and commercial job sites across 48374, 48375, and 48377 with upfront flat-rate pricing.",
+    "localProjectsHeading": "Residential & Retail Dumpster Support in Novi",
+    "localProjectsDesc": "From high-end residential remodels near 10 Mile and Beck Road to tight retail strip turnovers along Grand River and Novi Road, our fleet handles both homeowner and commercial timelines.",
+    "localProjectTypes": [
+      "Retail store build-outs, office suites, and tenant demos near Twelve Oaks Mall",
+      "Lakefront home remodels and teardowns near Walled Lake and 13 Mile",
+      "Subdivision roof replacements, kitchen renovations, and estate purges",
+      "Commercial landscaping, brush clearing, and concrete sidewalk tear-outs"
+    ],
+    "feature1Sub": "Subdivision & Commercial Ready",
+    "feature1Title": "Driveway-Safe Roll-Offs for Novi Homes & Businesses",
+    "feature1Desc": "Whether you need a neat driveway placement in a Novi subdivision or timed early-morning swaps behind a retail plaza on Grand River, our drivers protect your pavement and hit your schedule.",
     "feature1Bullets": [
-      "Wood protective skids placed under every container wheel",
-      "Clean, neighborhood-friendly dumpster appearance",
-      "On-time delivery and flexible pickup scheduling"
+      "Driveway-safe rubber wheels protect residential drives and paved lots",
+      "Clean equipment suited for HOA communities and retail centers",
+      "Direct communication with local Metro Detroit dispatchers"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Commercial & Residential Dispatch",
-    "feature2Title": "Fast Dumpster Delivery Across Novi & Twelve Oaks Area",
-    "feature2Desc": "From retail tenant improvements near Twelve Oaks Mall to residential estate cleanouts, Dumpsters Now delivers the right size bin right when you need it.",
+    "feature1Img": "/assets/images/dumpstersnow-real-4.webp",
+    "feature2Sub": "Minutes from Our Northville Hub",
+    "feature2Title": "Same-Day Delivery Across 48374, 48375 & 48377",
+    "feature2Desc": "Being right next door to Novi lets us turn around drop-offs, swaps, and pickups fast so contractors never have crews standing around waiting for an empty container.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "Walk-in rear doors for easy equipment & furniture loading",
-      "Direct phone booking with local Metro Detroit support"
+      "15, 20, 30, and 40-yard containers ready to roll",
+      "Walk-in rear doors for heavy fixtures, cabinets, and appliances",
+      "Flat-rate quotes with delivery, haul-away, and tonnage included"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-7.webp",
+    "nearbySlugs": [
+      "dumpster-rental-northville-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-southfield-mi"
+    ],
+    "faqs": [
+      {
+        "question": "How fast can you deliver a roll-off dumpster to Novi, MI?",
+        "answer": "Our dispatch yard is right next door in Northville, allowing same-day or next-day delivery across 48374, 48375, and 48377."
+      },
+      {
+        "question": "Do I need a permit for a dumpster in Novi?",
+        "answer": "Private driveway and private commercial parking lot placements do not require a City of Novi permit. Public street placement requires Novi DPW approval."
+      },
+      {
+        "question": "Can you handle commercial retail build-outs near Twelve Oaks Mall?",
+        "answer": "Yes. We supply 20, 30, and 40-yard dumpsters with scheduled morning drop-offs and rapid swap-outs for commercial contractors in Novi."
+      },
+      {
+        "question": "What are your flat-rate dumpster prices in Novi?",
+        "answer": "Prices start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard roll-off, including 7 days, delivery, pickup, and weight allowance."
+      }
+    ]
   },
   {
     "slug": "dumpster-rental-westland-mi",
     "cityName": "Westland",
     "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Westland MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Westland, MI. Fast delivery across Wayne Rd, Warren Rd, Ford Rd & Joy Rd. Driveway protection & flat rates from $375.",
-    "neighborhoods": "Wayne Road Corridor, Warren Road Commercial Area, Ford Road & Joy Road Neighborhoods, Central City Park Vicinity, Marquette & Cherry Hill.",
-    "hubDistance": "6\u201310 Miles (18-Min Dispatch)",
-    "permitInfo": "Private driveway placement in Westland does not require a municipal permit. Dumpster placement on city streets requires authorization from the City of Westland Building Division.",
-    "recommendedSizes": "15-Yard for small garage & yard clear-outs; 20-Yard for roof shingle removals & home updates.",
+    "zipCodes": "48185, 48186",
+    "metaTitle": "Dumpster Rental Westland MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Westland, MI (48185, 48186). Fast delivery across Wayne Rd, Ford Rd & Warren Rd. Driveway-safe flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Flat-rate roll-off dumpster rentals for Westland home cleanouts, roofing jobs, and remodeling projects across 48185 and 48186.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "Wayne Road Corridor, Warren Road, Ford Road & Central City Park, Joy Road, Merriman Road, and Cherry Hill Neighborhoods.",
+    "hubDistance": "8–12 Miles (18-Min Dispatch)",
+    "permitInfo": "Private driveway placement in the City of Westland requires no municipal permit. If you must place a roll-off on a public roadway, contact the City of Westland Building Department for street authorization first.",
+    "recommendedSizes": "15-Yard for garage cleanouts, rental turnovers, and small yard jobs; 20-Yard for full basement purges, shingle tear-offs, and kitchen remodels; 30-Yard for whole-house cleanouts.",
     "heroSub": "WESTLAND, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Westland, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Westland with flat-rate transparent pricing.",
-    "feature1Sub": "Fast Local Dispatch",
-    "feature1Title": "Affordable & Quick Roll-Off Delivery in Westland",
-    "feature1Desc": "Minutes away from our central hub, Westland residents and contractors enjoy rapid delivery and flexible rental terms for cleanouts and remodeling.",
+    "heroTitle": "Affordable Flat-Rate Dumpster Rental in Westland, MI",
+    "heroDesc": "Serving Westland homeowners, landlords, and contractors across 48185 and 48186 with driveway-safe delivery and one transparent flat price.",
+    "localProjectsHeading": "Popular Dumpster Uses Across Westland",
+    "localProjectsDesc": "Westland is one of our busiest daily routes. From quick landlord turnovers off Wayne Road to roof replacements near Central City Park, we keep drop-offs simple and on budget.",
+    "localProjectTypes": [
+      "Garage, basement, and rental property cleanouts in 48185 and 48186",
+      "Single-family roof replacements, siding jobs, and storm debris clearing",
+      "Kitchen and bathroom remodels along Ford Road, Warren Road, and Joy Road",
+      "Concrete patio, sidewalk, and driveway removals with heavy-fill bins"
+    ],
+    "feature1Sub": "Daily Westland Route",
+    "feature1Title": "Fast, Driveway-Safe Drop-Offs in 48185 & 48186",
+    "feature1Desc": "Skip expensive per-item junk hauling crews and broker markups. We drop a clean roll-off right in your Westland driveway on rubber wheels and haul it away on your call.",
     "feature1Bullets": [
-      "Driveway protection boards placed under every roller wheel",
-      "Same-day & next-day delivery along Wayne & Ford Roads",
-      "Flat-rate pricing with generous weight allowances"
+      "Driveway-safe rubber wheels protect concrete and asphalt drives",
+      "Same-day and next-day dispatch along Wayne, Ford, and Warren Roads",
+      "All-inclusive flat rates with generous weight allowances"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Westland Home & Job Site Support",
-    "feature2Title": "Clean Dumpsters for Westland Projects",
-    "feature2Desc": "Tackling a garage purge or roof replacement in Westland? Count on Dumpsters Now for clean equipment and friendly local customer service.",
+    "feature1Img": "/assets/images/dumpstersnow-real-5.webp",
+    "feature2Sub": "Simple Loading & Pickup",
+    "feature2Title": "Easy Walk-In Dumpsters for Westland Projects",
+    "feature2Desc": "Every container features wide-opening rear doors so you can walk heavy appliances, couches, and demolition scrap straight inside instead of lifting over high walls.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "Easy loading hinged rear doors on all containers",
-      "7-day rental period with quick extension options"
+      "15, 20, 30, and 40-yard roll-offs ready for quick delivery",
+      "7-day rental window included so you can load at your own pace",
+      "Direct phone support from our local dispatch team"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
-  },
-  {
-    "slug": "dumpster-rental-southfield-mi",
-    "cityName": "Southfield",
-    "county": "Oakland County",
-    "metaTitle": "Dumpster Rental Southfield MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Southfield, MI. Fast delivery across Southfield Town Center, Telegraph Rd & Northwestern Hwy. Driveway protection & flat rates from $375.",
-    "neighborhoods": "Southfield Town Center & Golden Triangle, Telegraph Road Corridor, Northwestern Highway Business District, Evergreen Road Neighborhoods, Franklin Road & Civic Center Area.",
-    "hubDistance": "12–16 Miles (25-Min Dispatch)",
-    "permitInfo": "The City of Southfield permits private driveway dumpster placement without a municipal permit. Placement on public streets or within the Town Center business district right-of-way requires a temporary obstruction permit from the Southfield Department of Public Works.",
-    "recommendedSizes": "20-Yard for office & retail tenant build-outs near Southfield Town Center; 30-Yard for larger commercial renovations and multi-family cleanouts.",
-    "heroSub": "SOUTHFIELD, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Southfield, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Southfield with flat-rate transparent pricing.",
-    "feature1Sub": "Commercial & Office Corridor Service",
-    "feature1Title": "Dependable Roll-Off Dumpsters for Southfield Businesses & Homes",
-    "feature1Desc": "From high-rise office cleanouts near Southfield Town Center to residential remodels off Evergreen and Franklin Roads, we bring clean, well-maintained containers and careful placement to every delivery.",
-    "feature1Bullets": [
-      "Wood protective skids placed under every roller wheel to protect driveways and parking lots",
-      "Experience servicing dense commercial corridors along Telegraph Rd & Northwestern Hwy",
-      "Clean, freshly painted containers suitable for office parks and business districts"
+    "feature2Img": "/assets/images/dumpstersnow-real-3.webp",
+    "nearbySlugs": [
+      "dumpster-rental-garden-city-mi",
+      "dumpster-rental-canton-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-dearborn-heights-mi"
     ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Fast Local Southfield Dispatch",
-    "feature2Title": "Same-Day & Next-Day Roll-Off Delivery Across Southfield",
-    "feature2Desc": "Whether you're managing a tenant improvement project near the Town Center or clearing out a home near Beech Woods Park, our team keeps your project moving with rapid delivery and pickup.",
-    "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "7-day standard rental period with easy extension options",
-      "Local phone support with immediate quote confirmations"
-    ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
-  },
-  {
-    "slug": "dumpster-rental-detroit-mi",
-    "cityName": "Detroit",
-    "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Detroit MI | Local Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Detroit, MI. Fast delivery across Downtown, Midtown, Corktown & Outer Drive. Driveway protection & flat rates from $375.",
-    "neighborhoods": "Downtown Detroit, Midtown & New Center, Corktown & Woodbridge, Palmer Woods & Sherwood Forest, East English Village & Rosedale Park.",
-    "hubDistance": "12\u201318 Miles (25-Min Dispatch)",
-    "permitInfo": "Placement on private property or driveways in Detroit requires no permit. Street placements require a Right-of-Way Permit from the Detroit Department of Public Works.",
-    "recommendedSizes": "20-Yard for urban home renovations & roofing; 30/40-Yard for commercial teardowns & commercial property purges.",
-    "heroSub": "DETROIT, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Reliable & Clean Dumpster Rental Delivered to Detroit, MI",
-    "heroDesc": "Skip call centers and hidden weight surcharges. Dumpsters Now delivers clean, driveway-safe roll-off dumpsters straight to your home, job site, or business in Detroit with flat-rate transparent pricing.",
-    "feature1Sub": "Urban & Neighborhood Care",
-    "feature1Title": "Professional Roll-Off Dumpster Delivery in Detroit",
-    "feature1Desc": "Servicing residential and commercial properties across Detroit with compact trucks and protective placement equipment for narrow urban driveways.",
-    "feature1Bullets": [
-      "Protective wood planks placed under roller wheels to safeguard driveways",
-      "Experience navigating tight Detroit city streets & alleyways",
-      "Clean, well-maintained equipment suitable for residential & commercial sites"
-    ],
-    "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Commercial & Residential Coverage",
-    "feature2Title": "Fast Dumpster Delivery Across Metro Detroit",
-    "feature2Desc": "From historic home renovations in Corktown and Midtown to large-scale commercial property cleanouts, we provide rapid delivery and reliable pickups.",
-    "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "Transparent flat-rate pricing with zero hidden weight surcharges",
-      "Local phone booking & customer support"
-    ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "faqs": [
+      {
+        "question": "Do I need a permit to put a dumpster in my driveway in Westland?",
+        "answer": "No permit is required for placing a dumpster on your private residential driveway in Westland. Street placement requires approval from the City of Westland Building Department."
+      },
+      {
+        "question": "How much does a 15-yard or 20-yard dumpster cost in Westland, MI?",
+        "answer": "A 15-yard dumpster starts at $375 and a 20-yard starts at $425, including 7 days, delivery, pickup, and included tonnage."
+      },
+      {
+        "question": "Can I get same-day dumpster delivery in Westland?",
+        "answer": "Yes. Westland is on our daily route, so same-day delivery is frequently available when ordered in the morning, with guaranteed next-day slots."
+      },
+      {
+        "question": "What items are not allowed in a Westland roll-off dumpster?",
+        "answer": "Hazardous waste, wet paint, motor oil, tires, car batteries, propane tanks, and asbestos cannot go in standard roll-offs. Standard household junk, furniture, drywall, wood, and shingles are all accepted."
+      }
+    ]
   },
   {
     "slug": "dumpster-rental-garden-city-mi",
     "cityName": "Garden City",
     "county": "Wayne County",
-    "metaTitle": "Dumpster Rental Garden City MI | Flat Rate Delivery | Dumpsters Now",
-    "metaDescription": "Rent roll-off dumpsters in Garden City, MI. Fast delivery across Ford Rd, Middlebelt & Merriman. Driveway protection and flat rates starting at $375.",
-    "neighborhoods": "Ford Road Commercial Corridor, Middlebelt & Merriman Neighborhoods, Garden City Hospital Area, Maplewood Park, Marquette & Warren Rd Sections.",
-    "hubDistance": "14\u201318 Miles (25-Min Dispatch)",
-    "permitInfo": "The City of Garden City permits private residential driveway dumpster placement without a municipal permit. Street placement on public roads requires prior approval from the Garden City Building Department. We place protective wood boards under all container rollers to protect your concrete or asphalt driveway.",
-    "recommendedSizes": "15-Yard for garage cleanouts and small roof tear-offs; 20-Yard for kitchen renovations and whole-home cleanouts.",
+    "zipCodes": "48135",
+    "metaTitle": "Dumpster Rental Garden City MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Garden City, MI (48135). Fast delivery across Ford Rd, Middlebelt & Merriman. Driveway-safe flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Driveway-safe roll-off dumpsters for residential cleanouts, roofing, and remodeling across Ford Rd, Middlebelt, and Merriman in 48135.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "Ford Road Corridor, Middlebelt & Merriman Roads, Garden City Hospital Area, Maplewood Park, Marquette Road, and Warren Road.",
+    "hubDistance": "12–16 Miles (22-Min Dispatch)",
+    "permitInfo": "The City of Garden City permits private residential driveway dumpster placement without a municipal permit. Placing a dumpster on a city street requires prior approval from the Garden City Building Department.",
+    "recommendedSizes": "15-Yard for standard Garden City bungalow basements, garages, and bath remodels; 20-Yard for roof tear-offs, flooring, and full-home cleanouts.",
     "heroSub": "GARDEN CITY, MI ROLL-OFF DUMPSTER RENTALS",
-    "heroTitle": "Roll-Off Dumpster Rentals Delivered to Garden City, MI",
-    "heroDesc": "Order driveway-safe roll-off dumpsters delivered straight to your home or work site in Garden City with flat-rate transparent pricing and zero surprise fees.",
-    "feature1Sub": "Residential Driveway Protection",
-    "feature1Title": "Driveway-Safe Dumpster Delivery for Garden City Homes",
-    "feature1Desc": "Most homes in Garden City have concrete or asphalt driveways that need careful protection. Our drivers place heavy-duty wood boards beneath container wheels before setting the dumpster down.",
+    "heroTitle": "Driveway-Safe Dumpster Rental in Garden City, MI",
+    "heroDesc": "Compact, driveway-friendly roll-off dumpsters delivered straight to homes and contractors in 48135 with upfront flat rates and zero surprise weight fees.",
+    "localProjectsHeading": "Tailored for Garden City Homes & Lots",
+    "localProjectsDesc": "Garden City's residential neighborhoods along Middlebelt, Inkster, and Merriman have classic single-car and two-car concrete drives. Our 15-yard and 20-yard containers fit cleanly without blocking sidewalks.",
+    "localProjectTypes": [
+      "Basement and garage cleanouts near Garden City Hospital and Maplewood Park",
+      "Roofing shingle tear-offs, siding upgrades, and window replacements",
+      "Kitchen renovations, carpet removal, and estate clear-outs in 48135",
+      "Small commercial cleanups along the Ford Road retail strip"
+    ],
+    "feature1Sub": "Compact Driveway Fit",
+    "feature1Title": "Driveway Protection for Garden City Concrete Drives",
+    "feature1Desc": "Older concrete driveways need careful placement. Our bins roll on heavy-duty rubber wheels with optional protection boards so you get a clean drop and clean pickup.",
     "feature1Bullets": [
-      "Protective wood boards placed under every roller wheel",
-      "Compact container footprint designed for standard residential driveways",
-      "Clean, well-maintained dumpsters delivered on schedule"
+      "Driveway-safe rubber wheels prevent scuffs and cracking",
+      "Compact 15-yard and 20-yard footprints fit standard 48135 driveways",
+      "Clean, well-kept containers delivered right on schedule"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-7.webp",
+    "feature2Sub": "Fast Ford Road Dispatch",
+    "feature2Title": "Same-Day & Next-Day Delivery Across Garden City",
+    "feature2Desc": "Book online in under two minutes or call our local dispatch team directly. We drop off along Ford Road, Cherry Hill, and Marquette without making you wait days.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard sizes available locally",
+      "7-day rental period with straightforward extensions",
+      "Transparent flat rates with delivery and haul-away included"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-4.webp",
+    "nearbySlugs": [
+      "dumpster-rental-westland-mi",
+      "dumpster-rental-dearborn-heights-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-redford-mi",
+      "dumpster-rental-canton-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a driveway dumpster in Garden City, MI?",
+        "answer": "No permit is required when placing a dumpster on your private driveway in 48135. Public street placement requires Garden City Building Department approval."
+      },
+      {
+        "question": "What size dumpster fits best in a Garden City residential driveway?",
+        "answer": "Our 15-yard (17' x 7') and 20-yard (18' x 7') containers are the top picks for Garden City homes because they fit neatly inside standard driveways without hanging over the sidewalk."
+      },
+      {
+        "question": "How much is a dumpster rental in Garden City?",
+        "answer": "Flat-rate rentals start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard dumpster."
+      },
+      {
+        "question": "How long can I keep the dumpster at my Garden City property?",
+        "answer": "Every rental includes a standard 7-day period, and you can call anytime for early pickup or extra days if your project runs longer."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-southfield-mi",
+    "cityName": "Southfield",
+    "county": "Oakland County",
+    "zipCodes": "48033, 48034, 48075, 48076",
+    "metaTitle": "Dumpster Rental Southfield MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Southfield, MI (48033, 48034, 48075, 48076). Commercial & residential delivery on Telegraph & Evergreen. Flat rates from $375.",
+    "shortDesc": "Commercial roll-offs for Southfield office parks along Telegraph & Northwestern Hwy, plus driveway-safe residential bins.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Southfield Town Center, Telegraph Road Corridor, Northwestern Highway, Evergreen Road, Lahser Road, 10 Mile & 12 Mile Neighborhoods.",
+    "hubDistance": "12–16 Miles (25-Min Dispatch)",
+    "permitInfo": "The City of Southfield allows private driveway and private commercial parking lot placements without a permit. Placement on a public roadway or right-of-way requires a permit from the Southfield Department of Public Works.",
+    "recommendedSizes": "20-Yard for residential cleanouts, roofing, and office suite turnovers; 30-Yard & 40-Yard for commercial build-outs and multi-family property cleanups.",
+    "heroSub": "SOUTHFIELD, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Commercial & Residential Dumpster Rental in Southfield, MI",
+    "heroDesc": "Serving Southfield offices, contractors, and homeowners across 48033, 48034, 48075, and 48076 with on-time roll-off drops and transparent flat pricing.",
+    "localProjectsHeading": "Supporting Southfield Offices, Contractors & Homes",
+    "localProjectsDesc": "Southfield blends major commercial corridors along Northwestern Highway and Telegraph with established neighborhoods off Evergreen and 12 Mile. We dispatch the right size bin for both.",
+    "localProjectTypes": [
+      "Office suite clear-outs and retail renovations near Southfield Town Center",
+      "Apartment and multi-family unit turnovers along Lahser and Telegraph",
+      "Residential home remodels, estate cleanouts, and roof replacements",
+      "Heavy concrete, asphalt, and parking-lot repair debris hauling"
+    ],
+    "feature1Sub": "Commercial Corridor Ready",
+    "feature1Title": "Dependable Roll-Off Service for Southfield Sites",
+    "feature1Desc": "Property managers and commercial contractors rely on predictable delivery windows. We coordinate dock or lot placement cleanly and run rubber-wheeled bins that protect paved lots.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect office lots and residential concrete",
+      "Fast swap-outs along Telegraph Rd, I-696, and Northwestern Hwy",
+      "Clean, freshly painted containers appropriate for business parks"
     ],
     "feature1Img": "/assets/images/20230605_104913.webp",
-    "feature2Sub": "Fast Local Dispatch",
-    "feature2Title": "Next-Day Delivery Across Garden City & Ford Road",
-    "feature2Desc": "Whether you are clearing out a basement near Garden City Hospital or remodeling a home off Middlebelt, our trucks provide prompt drop-offs and timely haul-aways.",
+    "feature2Sub": "Fast Oakland County Dispatch",
+    "feature2Title": "Same-Day & Next-Day Delivery Across Southfield",
+    "feature2Desc": "Whether you are clearing a suite near Civic Center Drive or remodeling a home off 10 Mile, our team gets containers on site fast and pulls them promptly.",
     "feature2Bullets": [
-      "15, 20, 30, and 40-yard roll-off container sizes in stock",
-      "7-day standard rental period with straightforward extension options",
-      "Direct phone booking with Metro Detroit dispatchers"
+      "15, 20, 30, and 40-yard roll-offs stocked locally",
+      "7-day rental window with flexible contractor extensions",
+      "Upfront flat rates with zero surprise surcharges"
     ],
-    "feature2Img": "/assets/images/dumpstersnow-real-4.webp"
+    "feature2Img": "/assets/images/dumpstersnow-real-2.webp",
+    "nearbySlugs": [
+      "dumpster-rental-detroit-mi",
+      "dumpster-rental-redford-mi",
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-novi-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do you deliver commercial dumpsters to Southfield office parks?",
+        "answer": "Yes. We regularly deliver 20, 30, and 40-yard roll-off containers for office cleanouts, tenant improvements, and property management turnovers across Southfield Town Center and Northwestern Hwy."
+      },
+      {
+        "question": "Do I need a permit for a dumpster in Southfield, MI?",
+        "answer": "No permit is needed when placed on a private driveway or private commercial lot. Public street placement requires approval from the City of Southfield DPW."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Southfield?",
+        "answer": "Flat-rate pricing starts at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      },
+      {
+        "question": "Can you do same-day swap-outs for commercial contractors in Southfield?",
+        "answer": "Yes. Call our local dispatch line early in the day and we can schedule a swap-out so your crew never stops working."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-detroit-mi",
+    "cityName": "Detroit",
+    "county": "Wayne County",
+    "zipCodes": "48201–48238",
+    "metaTitle": "Dumpster Rental Detroit MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Detroit, MI. Same-day delivery across Midtown, Corktown, Rosedale Park & Downtown. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Heavy-duty roll-off dumpsters for Detroit home restorations, property cleanouts, roofing, and commercial job sites.",
+    "popularSize": "20-Yard, 30-Yard & 40-Yard",
+    "neighborhoods": "Downtown Detroit, Midtown & New Center, Corktown, Woodbridge, Rosedale Park, Grandmont, Palmer Woods, Bagley, and East English Village.",
+    "hubDistance": "14–22 Miles (25-Min Dispatch)",
+    "permitInfo": "Private driveway or private lot placement in the City of Detroit requires no permit. Any container placed on a city street or alley right-of-way requires a Right-of-Way Permit from the Detroit Department of Public Works (DPW).",
+    "recommendedSizes": "20-Yard for residential rehabs, roofing, and tenant cleanouts; 30-Yard for full brick home gut-outs; 40-Yard for commercial build-outs and major demolition.",
+    "heroSub": "DETROIT, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Same-Day Roll-Off Dumpster Rental in Detroit, MI",
+    "heroDesc": "Built for Detroit contractors, investors, and homeowners. Fast delivery across every Detroit neighborhood with upfront flat rates and no surprise weight bills.",
+    "localProjectsHeading": "Built for Detroit Rehabs, Cleanouts & Job Sites",
+    "localProjectsDesc": "Detroit projects often involve heavy plaster walls, old brick, narrow side drives, and tight turnaround schedules for investors and contractors. Our drivers know the city streets and get containers placed cleanly.",
+    "localProjectTypes": [
+      "Full interior gut rehabs and investment property cleanouts in Rosedale Park, Bagley, and Grandmont",
+      "Commercial tenant build-outs and warehouse cleanups in Midtown, Corktown, and New Center",
+      "Roof tear-offs, garage demolitions, and heavy plaster/lath removal",
+      "Concrete driveway, porch, and foundation rubble hauling"
+    ],
+    "feature1Sub": "Urban Street & Alley Experience",
+    "feature1Title": "Reliable Roll-Off Delivery Across Detroit Neighborhoods",
+    "feature1Desc": "Narrow city lots and tight residential blocks take experienced local drivers. We drop clean, rubber-wheeled roll-offs right where your crew can load fast without tearing up concrete.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect concrete drives and commercial pads",
+      "Experienced navigating narrow Detroit side streets and rehab sites",
+      "Fast swap-outs so investor and contractor crews stay on schedule"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-3.webp",
+    "feature2Sub": "Investor & Contractor Friendly",
+    "feature2Title": "15 to 40 Yard Dumpsters With Flat-Rate Pricing",
+    "feature2Desc": "No national call centers and no surprise disposal tickets weeks later. Lock in one flat rate upfront for your Detroit cleanout, roof job, or commercial renovation.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs plus heavy-fill concrete bins",
+      "Same-day and next-day dispatch across Wayne County",
+      "Direct phone line to local dispatch for quick pickups"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-1.webp",
+    "nearbySlugs": [
+      "dumpster-rental-dearborn-mi",
+      "dumpster-rental-redford-mi",
+      "dumpster-rental-southfield-mi",
+      "dumpster-rental-allen-park-mi",
+      "dumpster-rental-dearborn-heights-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a dumpster in Detroit, MI?",
+        "answer": "No permit is required if the dumpster sits on private property or a private driveway. Placing a container on a public street requires a Right-of-Way Permit from the Detroit DPW."
+      },
+      {
+        "question": "What dumpster size works best for a Detroit home gut rehab?",
+        "answer": "Most Detroit investors choose a 30-yard dumpster for a full interior gut or a 20-yard container when hauling dense plaster, tile, or roofing shingles."
+      },
+      {
+        "question": "Can you deliver same-day in Detroit?",
+        "answer": "Yes. Same-day delivery is frequently available across Detroit when you book online or call (888) 870-9906 in the morning."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Detroit?",
+        "answer": "Flat-rate rentals in Detroit start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-dearborn-mi",
+    "cityName": "Dearborn",
+    "county": "Wayne County",
+    "zipCodes": "48120, 48124, 48126, 48128",
+    "metaTitle": "Dumpster Rental Dearborn MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Dearborn, MI (48120, 48124, 48126, 48128). Same-day delivery across East & West Dearborn, Michigan Ave & Ford Rd. Rates from $375.",
+    "shortDesc": "Fast flat-rate roll-off dumpsters across East Dearborn, West Dearborn, Michigan Ave, and Ford Rd with driveway-safe rubber wheels.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "West Dearborn, East Dearborn, Michigan Avenue Corridor, Ford Road, Schaefer Road, Telegraph Road, Dearborn Hills, and Springwells Park.",
+    "hubDistance": "14–18 Miles (22-Min Dispatch)",
+    "permitInfo": "Private driveway placement in the City of Dearborn does not require a municipal permit. If your lot requires street placement on a public road, contact the City of Dearborn Department of Public Works or Residential Services for a right-of-way permit.",
+    "recommendedSizes": "15-Yard for tight East Dearborn driveways and basement purges; 20-Yard for kitchen remodels and roof tear-offs in West Dearborn; 30-Yard for whole-home renovations and commercial build-outs.",
+    "heroSub": "DEARBORN, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Same-Day Dumpster Rental in Dearborn, MI",
+    "heroDesc": "Serving East and West Dearborn across 48120, 48124, 48126, and 48128 with driveway-safe rubber wheels, flat-rate pricing, and local phone dispatch.",
+    "localProjectsHeading": "Built for East & West Dearborn Homes & Businesses",
+    "localProjectsDesc": "Dearborn is one of our highest-volume service areas. From classic brick colonials in West Dearborn and Springwells Park to restaurant and retail remodels along Michigan Avenue and Schaefer, we know how to place bins cleanly in tight spaces.",
+    "localProjectTypes": [
+      "Kitchen, basement, and whole-home remodels across Dearborn Hills and West Dearborn",
+      "Tight-driveway cleanouts and roof replacements in East Dearborn (48126)",
+      "Commercial store, office, and restaurant build-outs along Michigan Ave and Ford Rd",
+      "Concrete driveway, garage floor, and brick masonry tear-outs"
+    ],
+    "feature1Sub": "East & West Dearborn Specialists",
+    "feature1Title": "Clean, Driveway-Safe Placement for Dearborn Homes",
+    "feature1Desc": "Older Dearborn brick homes often feature narrow side drives and tight turn-ins. Our drivers maneuver cleanly and drop containers on rubber wheels so your concrete and curbs stay protected.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect concrete, brick, and asphalt drives",
+      "Compact 15-yard and 20-yard footprints fit narrow 48124 and 48126 driveways",
+      "Fast delivery across Michigan Ave, Ford Rd, Schaefer, and Southfield Fwy"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-1.webp",
+    "feature2Sub": "Transparent Flat-Rate Pricing",
+    "feature2Title": "Same-Day Drop-Off & Haul-Away Across Dearborn",
+    "feature2Desc": "No hidden fuel charges or broker markups. Lock in your Dearborn roll-off online in two minutes or call Hysam's dispatch desk directly for same-day availability.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs plus heavy-fill concrete bins",
+      "7-day standard rental window with easy pickup scheduling",
+      "5.0-star Google rated local Metro Detroit hauler"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-6.webp",
+    "nearbySlugs": [
+      "dumpster-rental-dearborn-heights-mi",
+      "dumpster-rental-allen-park-mi",
+      "dumpster-rental-detroit-mi",
+      "dumpster-rental-taylor-mi",
+      "dumpster-rental-redford-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a driveway dumpster in Dearborn, MI?",
+        "answer": "No municipal permit is required when the dumpster is placed entirely on your private driveway in Dearborn. Placing a container on a public street requires city right-of-way approval."
+      },
+      {
+        "question": "Can your trucks fit into narrower East Dearborn driveways?",
+        "answer": "Yes. Our 15-yard container is 17' x 7' and rides on rubber wheels, making it ideal for tighter driveways in 48126 and 48120."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Dearborn?",
+        "answer": "Flat-rate rentals in Dearborn start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard dumpster, with delivery, pickup, and tonnage included."
+      },
+      {
+        "question": "Do you haul broken concrete and brick from Dearborn driveways?",
+        "answer": "Yes. We deliver heavy-fill concrete dumpsters for driveway, sidewalk, porch, and brick tear-outs across all Dearborn ZIP codes."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-dearborn-heights-mi",
+    "cityName": "Dearborn Heights",
+    "county": "Wayne County",
+    "zipCodes": "48125, 48127",
+    "metaTitle": "Dumpster Rental Dearborn Heights MI | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Dearborn Heights, MI (48125, 48127). Fast delivery across Telegraph, Ford Rd & Van Born. Driveway-safe flat rates from $375.",
+    "shortDesc": "Driveway-safe roll-off dumpsters for north and south Dearborn Heights (48125 & 48127) along Telegraph, Ford Rd, and Van Born.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "North Dearborn Heights (48127), South Dearborn Heights (48125), Telegraph Road, Ford Road, Warren Avenue, Van Born Road, and Beech Daly Corridor.",
+    "hubDistance": "12–16 Miles (20-Min Dispatch)",
+    "permitInfo": "Private driveway placement in Dearborn Heights does not require a permit. Street placement on a public roadway requires prior clearance from the City of Dearborn Heights Building Department.",
+    "recommendedSizes": "15-Yard for basement flood cleanups, garage purges, and bath remodels; 20-Yard for roof tear-offs and kitchen updates; 30-Yard for estate cleanouts.",
+    "heroSub": "DEARBORN HEIGHTS, MI DUMPSTER RENTALS",
+    "heroTitle": "Fast Flat-Rate Dumpster Rental in Dearborn Heights, MI",
+    "heroDesc": "Serving both 48127 (North) and 48125 (South) Dearborn Heights with same-day delivery, rubber-wheeled driveway protection, and upfront flat-rate pricing.",
+    "localProjectsHeading": "Local Support for 48125 & 48127 Projects",
+    "localProjectsDesc": "From basement cleanouts along Ecorse Creek to roofing and remodeling jobs off Telegraph and Beech Daly, we drop containers quickly so debris never piles up in your yard.",
+    "localProjectTypes": [
+      "Fast-response basement cleanouts and flooring/drywall removal",
+      "Residential shingle roof tear-offs and siding updates along Beech Daly and Telegraph",
+      "Garage purges, deck removals, and whole-house estate cleanouts",
+      "Broken concrete patio and driveway removals"
+    ],
+    "feature1Sub": "North & South Coverage",
+    "feature1Title": "Driveway-Safe Delivery Across 48125 & 48127",
+    "feature1Desc": "Every container is delivered on driveway-safe rubber wheels by local drivers who know Dearborn Heights residential streets and tight side drives.",
+    "feature1Bullets": [
+      "Rubber wheels protect concrete and asphalt driveways from scrapes",
+      "Fast dispatch along Ford Rd, Telegraph Rd, Warren Ave, and Van Born",
+      "Walk-in rear doors for simple loading of bulky basement items"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-2.webp",
+    "feature2Sub": "No Hidden Fees",
+    "feature2Title": "Upfront Flat Pricing & Quick Pickup",
+    "feature2Desc": "Lock in one flat rate covering drop-off, your 7-day rental window, weight allowance, and prompt haul-away the day you call it in.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs ready for quick drop-off",
+      "Same-day and next-day dispatch across Western Wayne County",
+      "Direct local phone line with zero broker fees"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-5.webp",
+    "nearbySlugs": [
+      "dumpster-rental-dearborn-mi",
+      "dumpster-rental-garden-city-mi",
+      "dumpster-rental-westland-mi",
+      "dumpster-rental-redford-mi",
+      "dumpster-rental-taylor-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do you serve both North (48127) and South (48125) Dearborn Heights?",
+        "answer": "Yes. Our trucks run through both 48127 and 48125 daily along Ford Rd, Telegraph, Beech Daly, and Van Born Rd."
+      },
+      {
+        "question": "Do I need a permit for a dumpster in Dearborn Heights?",
+        "answer": "No permit is required for placing a dumpster on your private driveway. Street placement requires approval from the City of Dearborn Heights."
+      },
+      {
+        "question": "How fast can I get a dumpster for a basement cleanout in Dearborn Heights?",
+        "answer": "Same-day delivery is often available when you book or call early in the day, with guaranteed next-day delivery slots."
+      },
+      {
+        "question": "What does a dumpster rental cost in Dearborn Heights, MI?",
+        "answer": "Flat-rate pricing starts at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-taylor-mi",
+    "cityName": "Taylor",
+    "county": "Wayne County",
+    "zipCodes": "48180",
+    "metaTitle": "Dumpster Rental Taylor MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Taylor, MI (48180). Fast delivery across Telegraph, Eureka Rd & Goddard Rd. Driveway-safe flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Fast roll-off dumpsters across Taylor (48180) for residential cleanouts, roofing, and commercial sites along Telegraph and Eureka Rd.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Telegraph Road Corridor, Eureka Road Retail Area, Goddard Road, Wick Road, Pardee Road, Pelham Road, and Heritage Park Vicinity.",
+    "hubDistance": "16–20 Miles (25-Min Dispatch)",
+    "permitInfo": "Private driveway and private commercial lot placements in the City of Taylor require no municipal permit. Public roadway placement requires prior authorization from the City of Taylor Department of Public Works.",
+    "recommendedSizes": "15-Yard for garage cleanouts and small remodels; 20-Yard for residential roofs, siding, and basement purges; 30-Yard & 40-Yard for commercial warehouses and major cleanouts.",
+    "heroSub": "TAYLOR, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Flat-Rate Roll-Off Dumpster Rental in Taylor, MI",
+    "heroDesc": "Delivering driveway-safe 15 to 40 yard dumpsters across Taylor (48180) with fast I-94/I-75 dispatch and one transparent flat price.",
+    "localProjectsHeading": "Homeowner & Commercial Bins Across Taylor (48180)",
+    "localProjectsDesc": "Taylor's mix of residential neighborhoods and busy industrial/retail strips along Eureka Road, Telegraph, and I-94 makes it a core Downriver dispatch stop for our fleet.",
+    "localProjectTypes": [
+      "Home cleanouts, estate purges, and rental turnovers across 48180",
+      "Roof shingle replacements, siding tear-offs, and garage demolitions",
+      "Warehouse, retail, and commercial contractor build-outs along Eureka Rd and Telegraph",
+      "Heavy concrete, asphalt, and dirt hauling for driveway and lot repairs"
+    ],
+    "feature1Sub": "Downriver Gateway Dispatch",
+    "feature1Title": "On-Time Roll-Off Delivery Across Taylor",
+    "feature1Desc": "Skip hidden tonnage fees and slow national haulers. We drop clean, rubber-wheeled containers directly to your Taylor home or job site along Goddard, Wick, and Eureka Roads.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect concrete and blacktop drives",
+      "Fast delivery off I-94 and Telegraph Road across all of 48180",
+      "Wide rear swing doors for easy loading of bulky debris"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-4.webp",
+    "feature2Sub": "Residential & Industrial Ready",
+    "feature2Title": "15 to 40 Yard Containers With Transparent Rates",
+    "feature2Desc": "Whether you need a single 15-yard bin for a weekend garage purge or steady 30-yard swap-outs at a Taylor job site, your rate is locked upfront.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard dumpsters plus concrete bins in stock",
+      "7-day rental window with straightforward extensions",
+      "Local Michigan dispatchers answering the phone directly"
+    ],
+    "feature2Img": "/assets/images/20230605_104913.webp",
+    "nearbySlugs": [
+      "dumpster-rental-allen-park-mi",
+      "dumpster-rental-dearborn-heights-mi",
+      "dumpster-rental-dearborn-mi",
+      "dumpster-rental-westland-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a driveway dumpster in Taylor, MI?",
+        "answer": "No permit is required when the roll-off sits completely on your private driveway or commercial lot in 48180. Street placement requires City of Taylor DPW approval."
+      },
+      {
+        "question": "How much does it cost to rent a dumpster in Taylor?",
+        "answer": "All-inclusive flat rates start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      },
+      {
+        "question": "Do you deliver commercial roll-offs along Eureka Road and Telegraph?",
+        "answer": "Yes. We supply 20, 30, and 40-yard containers with fast swap-outs for Taylor contractors, warehouses, and retail renovations."
+      },
+      {
+        "question": "Can I rent a dumpster in Taylor for broken concrete or dirt?",
+        "answer": "Yes. We offer dedicated heavy-fill roll-offs for clean concrete, asphalt, brick, and fill dirt across Taylor and Downriver."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-allen-park-mi",
+    "cityName": "Allen Park",
+    "county": "Wayne County",
+    "zipCodes": "48101",
+    "metaTitle": "Dumpster Rental Allen Park MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Allen Park, MI (48101). Driveway-safe delivery along Allen Rd, Southfield Rd & Park Ave. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Driveway-safe 15 to 40 yard roll-off dumpsters delivered across Allen Park (48101) with upfront flat-rate pricing.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "Allen Road Corridor, Park Avenue, Southfield Road, Pelham Road, Roosevelt Road, and Fairlane Green Vicinity.",
+    "hubDistance": "16–20 Miles (24-Min Dispatch)",
+    "permitInfo": "Private driveway placements in Allen Park do not require a municipal permit. If street placement is necessary on a city street, check with the City of Allen Park Building Department for right-of-way clearance.",
+    "recommendedSizes": "15-Yard for brick bungalow basements, garages, and bath remodels; 20-Yard for roofing tear-offs and kitchen renovations; 30-Yard for full-home cleanouts and commercial sites near Fairlane Green.",
+    "heroSub": "ALLEN PARK, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Driveway-Safe Dumpster Rental in Allen Park, MI",
+    "heroDesc": "Clean, compact roll-off dumpsters delivered straight to homes and contractors in 48101 with rubber wheels, flat-rate pricing, and on-time haul-away.",
+    "localProjectsHeading": "Tailored for Allen Park Brick Homes & Local Projects",
+    "localProjectsDesc": "Allen Park's tree-lined residential blocks and classic brick homes along Allen Road and Park Avenue call for careful drivers and clean containers that fit standard driveways.",
+    "localProjectTypes": [
+      "Basement cleanouts, estate purges, and garage decluttering in 48101",
+      "Residential roof replacements, window upgrades, and siding projects",
+      "Kitchen and bathroom remodels near Park Avenue and Roosevelt Road",
+      "Retail and commercial cleanups around Fairlane Green and Southfield Road"
+    ],
+    "feature1Sub": "Careful Residential Placement",
+    "feature1Title": "Rubber-Wheeled Dumpsters Built for Allen Park Drives",
+    "feature1Desc": "We protect residential concrete driveways from scrapes and gouges with rubber wheels and precise drop placement so you keep access to your property.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect concrete and asphalt surfaces",
+      "Compact 15-yard and 20-yard containers fit 48101 driveways cleanly",
+      "Prompt drop-off and pickup along Allen Rd, Southfield Rd, and I-94"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-5.webp",
+    "feature2Sub": "Fast Local Dispatch",
+    "feature2Title": "Upfront Flat Rates With Zero Weight Surprises",
+    "feature2Desc": "Reserve online in two minutes or call our dispatch team directly. Delivery, 7-day rental, weight allowance, and haul-away are all built into one clear price.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs stocked locally",
+      "Walk-in rear double doors for easy heavy-item loading",
+      "5.0-star rated local Metro Detroit service"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-7.webp",
+    "nearbySlugs": [
+      "dumpster-rental-dearborn-mi",
+      "dumpster-rental-taylor-mi",
+      "dumpster-rental-dearborn-heights-mi",
+      "dumpster-rental-detroit-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a driveway dumpster in Allen Park, MI?",
+        "answer": "No permit is required when the container is placed on your private driveway in 48101. Street placement requires prior clearance from the City of Allen Park."
+      },
+      {
+        "question": "What dumpster size is most popular in Allen Park?",
+        "answer": "Most Allen Park homeowners choose a 15-yard dumpster for basement or garage cleanouts, or a 20-yard container for roofing tear-offs and multi-room remodels."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Allen Park?",
+        "answer": "Flat-rate pricing starts at $375 (15-yard), $425 (20-yard), $465 (30-yard), and $550 (40-yard), covering delivery, pickup, and included weight."
+      },
+      {
+        "question": "How quickly can you deliver to Allen Park?",
+        "answer": "Same-day delivery is often available for morning orders, with guaranteed next-day delivery across 48101."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-ypsilanti-mi",
+    "cityName": "Ypsilanti",
+    "county": "Washtenaw County",
+    "zipCodes": "48197, 48198",
+    "metaTitle": "Dumpster Rental Ypsilanti MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Ypsilanti, MI (48197, 48198). Fast delivery across Depot Town, Ypsilanti Twp & Washtenaw Ave. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Fast roll-off dumpsters for Ypsilanti & Ypsilanti Township cleanouts, student rental turnovers, roofing, and remodeling in 48197 & 48198.",
+    "popularSize": "20-Yard & 30-Yard",
+    "neighborhoods": "Depot Town, Normal Park, College Heights, Ypsilanti Township, Washtenaw Avenue, Michigan Avenue, Ford Lake, and Whittaker Road.",
+    "hubDistance": "14–18 Miles (22-Min Dispatch)",
+    "permitInfo": "Private driveway placement in the City of Ypsilanti and Ypsilanti Township requires no municipal permit. Placement on a public street in historic areas like Depot Town or Normal Park requires city right-of-way authorization.",
+    "recommendedSizes": "15-Yard for rental turnovers and historic home basement cleanouts; 20-Yard for roofing tear-offs and kitchen remodels; 30-Yard for whole-house renovations and multi-unit purges.",
+    "heroSub": "YPSILANTI, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Fast Flat-Rate Dumpster Rental in Ypsilanti, MI",
+    "heroDesc": "Serving Ypsilanti and Ypsilanti Township across 48197 and 48198 with quick I-94 dispatch, driveway-safe rubber wheels, and transparent flat rates.",
+    "localProjectsHeading": "Serving Ypsilanti Homeowners, Landlords & Contractors",
+    "localProjectsDesc": "From historic home restorations in Normal Park and Depot Town to multi-unit rental turnovers near EMU and subdivision remodels around Ford Lake, we keep Ypsilanti jobs moving.",
+    "localProjectTypes": [
+      "Student rental and multi-family property cleanouts near EMU and Washtenaw Ave",
+      "Historic home renovations and roof tear-offs in Normal Park and Depot Town",
+      "Subdivision basement, garage, and yard cleanouts in Ypsilanti Township (48197/48198)",
+      "Concrete patio, sidewalk, and driveway tear-outs"
+    ],
+    "feature1Sub": "Washtenaw County Route",
+    "feature1Title": "Driveway-Safe Delivery Across 48197 & 48198",
+    "feature1Desc": "Right down Michigan Ave and I-94 from our western Wayne corridor, our drivers drop clean containers on rubber wheels so narrow historic drives and township subdivisions stay undamaged.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect concrete, brick, and gravel drives",
+      "Compact 15-yard bins fit tight Normal Park and Depot Town lots",
+      "Fast turnaround for landlords and contractors on tight deadlines"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-6.webp",
+    "feature2Sub": "Simple Flat Pricing",
+    "feature2Title": "Same-Day & Next-Day Roll-Off Delivery in Ypsilanti",
+    "feature2Desc": "Lock in one upfront flat rate covering delivery, your 7-day rental window, weight allowance, and quick pickup anywhere in Ypsilanti or Ypsilanti Township.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs in stock locally",
+      "Walk-in rear double doors for couches, mattresses, and lumber",
+      "Zero hidden fuel or environmental surcharges"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-3.webp",
+    "nearbySlugs": [
+      "dumpster-rental-canton-mi",
+      "dumpster-rental-plymouth-mi",
+      "dumpster-rental-westland-mi",
+      "dumpster-rental-northville-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do you deliver dumpsters to both City of Ypsilanti and Ypsilanti Township?",
+        "answer": "Yes. We serve all of 48197 and 48198, including Depot Town, Normal Park, Ford Lake, Whittaker Road, and Washtenaw Ave."
+      },
+      {
+        "question": "Do I need a permit for a driveway dumpster in Ypsilanti?",
+        "answer": "No permit is required when placing a dumpster on private property or a private driveway. Public street placement requires city approval."
+      },
+      {
+        "question": "What size dumpster works best for rental property turnovers in Ypsilanti?",
+        "answer": "A 15-yard container handles single-unit cleanouts and furniture disposal, while a 20-yard or 30-yard roll-off is best for multi-unit turnovers or full cleanouts."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Ypsilanti, MI?",
+        "answer": "Flat-rate rentals start at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      }
+    ]
+  },
+  {
+    "slug": "dumpster-rental-redford-mi",
+    "cityName": "Redford",
+    "county": "Wayne County",
+    "zipCodes": "48239, 48240",
+    "metaTitle": "Dumpster Rental Redford MI | Flat Rates | Dumpsters Now",
+    "metaDescription": "Rent a roll-off dumpster in Redford Township, MI (48239, 48240). Fast delivery along Telegraph, 5 Mile, 6 Mile & 7 Mile. Flat rates from $375. Call 888-870-9906.",
+    "shortDesc": "Fast, driveway-safe roll-off dumpsters for Redford Township homes and contractors across 48239 and 48240.",
+    "popularSize": "15-Yard & 20-Yard",
+    "neighborhoods": "Telegraph Road Corridor, Beech Daly Road, 5 Mile, 6 Mile & 7 Mile Roads, Grand River Avenue, Plymouth Road, and Lola Valley Park Area.",
+    "hubDistance": "10–14 Miles (18-Min Dispatch)",
+    "permitInfo": "Redford Charter Township allows dumpster placement on private residential driveways without a municipal permit. Any placement on a public street requires approval from Redford Township.",
+    "recommendedSizes": "15-Yard for bungalow basements, garage cleanouts, and rental turnovers; 20-Yard for shingle tear-offs and remodeling; 30-Yard for full estate cleanouts.",
+    "heroSub": "REDFORD, MI ROLL-OFF DUMPSTER RENTALS",
+    "heroTitle": "Fast Roll-Off Dumpster Rental in Redford, MI",
+    "heroDesc": "Minutes east of Livonia along I-96 and Telegraph, we deliver clean, driveway-safe roll-offs across 48239 and 48240 with flat-rate pricing.",
+    "localProjectsHeading": "Common Dumpster Projects in Redford Township",
+    "localProjectsDesc": "Redford's brick ranches and bungalows along Beech Daly, 6 Mile, and Plymouth Road have classic concrete drives where clean, rubber-wheeled placement matters.",
+    "localProjectTypes": [
+      "Full basement, attic, and garage cleanouts near Lola Valley and 6 Mile",
+      "Roof shingle replacements, siding jobs, and window tear-outs",
+      "Rental property cleanouts and kitchen/bath rehabs in 48239 and 48240",
+      "Commercial and auto/shop cleanups along Telegraph Road and Grand River"
+    ],
+    "feature1Sub": "Fast I-96 & Telegraph Access",
+    "feature1Title": "Driveway-Safe Containers for 48239 & 48240",
+    "feature1Desc": "Our local drivers drop clean roll-offs right in your Redford driveway on rubber wheels — no heavy steel rollers grinding into concrete and no waiting on broker callbacks.",
+    "feature1Bullets": [
+      "Driveway-safe rubber wheels protect residential concrete driveways",
+      "Compact 15-yard and 20-yard footprints fit Redford residential lots",
+      "Same-day and next-day delivery off I-96, 5 Mile, and Telegraph"
+    ],
+    "feature1Img": "/assets/images/dumpstersnow-real-7.webp",
+    "feature2Sub": "Straightforward Flat Rates",
+    "feature2Title": "One Flat Price for Delivery, Rental & Haul-Away",
+    "feature2Desc": "Book online in two minutes or call our local dispatch team. Every flat rate includes delivery, a 7-day rental window, included tonnage, and prompt pickup.",
+    "feature2Bullets": [
+      "15, 20, 30, and 40-yard roll-offs plus heavy-fill concrete bins",
+      "Easy walk-in rear doors for furniture, appliances, and drywall",
+      "Zero hidden fuel or environmental fees"
+    ],
+    "feature2Img": "/assets/images/dumpstersnow-real-2.webp",
+    "nearbySlugs": [
+      "dumpster-rental-livonia-mi",
+      "dumpster-rental-detroit-mi",
+      "dumpster-rental-dearborn-heights-mi",
+      "dumpster-rental-garden-city-mi",
+      "dumpster-rental-southfield-mi"
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a permit for a driveway dumpster in Redford Township?",
+        "answer": "No permit is required when placing a roll-off dumpster on your private driveway in 48239 or 48240. Street placement requires Redford Township approval."
+      },
+      {
+        "question": "How much does a dumpster rental cost in Redford, MI?",
+        "answer": "Flat-rate pricing starts at $375 for a 15-yard, $425 for a 20-yard, $465 for a 30-yard, and $550 for a 40-yard container."
+      },
+      {
+        "question": "Can I get same-day delivery in Redford?",
+        "answer": "Yes. Redford sits right along our I-96 and Telegraph route, so same-day delivery is frequently available for morning bookings."
+      },
+      {
+        "question": "What size dumpster is best for a Redford house cleanout or roof job?",
+        "answer": "Choose a 15-yard dumpster for smaller garage/basement cleanouts or a 20-yard dumpster for roofing tear-offs and multi-room remodels."
+      }
+    ]
   }
 ]

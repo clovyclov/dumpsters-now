@@ -321,11 +321,13 @@ function initQuoteForm() {
         if (currentPath.includes('/residential-dumpster-rentals/') ||
             currentPath.includes('/commercial-dumpster-rentals/') ||
             currentPath.includes('/construction-debris-dumpster-rentals/') ||
+            currentPath.includes('/concrete-dumpster-rentals/') ||
             currentPath.includes('/yard-debris-dumpster-rental/') ||
             currentPath.includes('/junk-removal-dumpsters/') ||
             currentPath.includes('/pricing-and-sizes/') ||
+            currentPath.includes('/service-areas/') ||
             currentPath.includes('/services/')) {
-          targetUrl = '../book-now/';
+          targetUrl = '/book-now/';
         }
 
         window.location.href = targetUrl;

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DumpsterSizeCalculator from '../../components/DumpsterSizeCalculator.astro';
+import cities from '../../data/cities.json';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -18,6 +19,18 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await post.render();
 const { title, description, pubDate, author, heroImage, category } = post.data;
+
+// Match local city pages relevant to this blog post for internal linking
+const slugLower = post.slug.toLowerCase();
+const titleLower = title.toLowerCase();
+const matchedCities = cities.filter(
+  (c) =>
+    slugLower.includes(c.cityName.toLowerCase().replace(/\s+/g, '-')) ||
+    titleLower.includes(c.cityName.toLowerCase())
+);
+const linkedCities = matchedCities.length > 0
+  ? matchedCities
+  : cities.filter((c) => ['Northville', 'Livonia', 'Canton', 'Dearborn', 'Westland', 'Detroit'].includes(c.cityName));
 
 function formatDate(dateStr: string | Date) {
   const options: Intl.DateTimeFormatOptions = { year: 'numeric', month: 'long', day: 'numeric' };
@@ -108,6 +121,27 @@ function formatDate(dateStr: string | Date) {
           <p style="font-size: 0.95rem; color: #475569; margin: 0; line-height: 1.5;">
             Hysam is the owner and operations director of <strong>Dumpsters Now</strong>. He personally manages dumpster dispatching across Wayne, Oakland, and Macomb counties, ensuring every customer gets driveway-safe delivery with zero hidden fees.
           </p>
+        </div>
+      </div>
+
+      <!-- Related Local City Service Area Links -->
+      <div style="background: #f8fafc; border: 2px solid #0f172a; border-radius: var(--radius-lg); padding: 24px 26px; margin-top: 35px;">
+        <div style="font-size: 0.8rem; font-weight: 800; text-transform: uppercase; color: var(--primary-red); letter-spacing: 0.5px; margin-bottom: 6px;">Local Service Area Pricing &amp; Permit Info</div>
+        <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 800; color: var(--text-dark); margin: 0 0 12px;">
+          {matchedCities.length > 0 ? `View Flat-Rate Dumpster Pricing in ${matchedCities.map((c) => c.cityName).join(' & ')}, MI` : 'Explore Local Metro Detroit Dumpster Rental Areas'}
+        </h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          {linkedCities.map((c) => (
+            <a href={`/service-areas/${c.slug}/`} style="padding: 8px 14px; background: #ffffff; border: 2px solid #0f172a; border-radius: 8px; color: #0f172a; font-weight: 700; font-size: 0.9rem; text-decoration: none;">
+              Dumpster Rental {c.cityName}, MI
+            </a>
+          ))}
+          <a href="/concrete-dumpster-rentals/" style="padding: 8px 14px; background: #ffffff; border: 2px solid #0f172a; border-radius: 8px; color: #0f172a; font-weight: 700; font-size: 0.9rem; text-decoration: none;">
+            Concrete &amp; Heavy-Fill Dumpsters
+          </a>
+          <a href="/service-areas/" style="padding: 8px 14px; background: var(--navy-dark); border: 2px solid var(--navy-dark); border-radius: 8px; color: #ffffff; font-weight: 700; font-size: 0.9rem; text-decoration: none;">
+            All 15 Service Areas
+          </a>
         </div>
       </div>
 

@@ -1,0 +1,230 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TestimonialSlider from '../../components/TestimonialSlider.astro';
+import QuoteFormSection from '../../components/QuoteFormSection.astro';
+import cities from '../../data/cities.json';
+
+const faqSchema = [
+  {
+    question: "What size dumpster is best for broken concrete, dirt, or brick?",
+    answer: "Because concrete, dirt, asphalt, and masonry weigh roughly 2,000 to 4,000 pounds per cubic yard, we dispatch heavy-duty 10-yard and 20-yard heavy-fill roll-offs so the loaded container stays safe and road-legal for hauling."
+  },
+  {
+    question: "How much does a concrete dumpster rental cost in Metro Detroit?",
+    answer: "Clean heavy-fill roll-off dumpsters start at $525 for a 10-yard heavy-fill bin and $650 for a 20-yard heavy-fill bin, covering delivery, pickup, and local disposal across Wayne, Oakland, and Washtenaw counties."
+  },
+  {
+    question: "Can I mix household trash or wood with broken concrete?",
+    answer: "To keep your flat heavy-fill rate, keep clean concrete, brick, block, dirt, rock, or asphalt separate from household junk, drywall, and lumber. Mixed loads must go to a general C&D landfill and carry standard tonnage limits."
+  },
+  {
+    question: "Will a concrete dumpster damage my driveway?",
+    answer: "Our containers use driveway-safe rubber wheels and our drivers can place protective boards underneath for paved or decorative drives. We can also position the bin alongside the tear-out zone for direct skid-steer or wheelbarrow loading."
+  },
+  {
+    question: "How quickly can you deliver a concrete or dirt dumpster?",
+    answer: "Same-day and next-day delivery are available across Metro Detroit from our Northville yard. Call (888) 870-9906 early in the day for urgent contractor swaps."
+  }
+];
+---
+
+<BaseLayout
+  title="Concrete & Dirt Dumpster Rental Metro Detroit | Dumpsters Now"
+  description="Rent heavy-fill roll-off dumpsters for broken concrete, dirt, brick, rock, and asphalt in Metro Detroit. 10 & 20 yard bins from $525. Call 888-870-9906."
+  canonical="https://dumpstersnow.com/concrete-dumpster-rentals/"
+  activePage="services"
+  faqSchema={faqSchema}
+  breadcrumbName="Concrete Dumpster Rentals"
+>
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="banner-pill">Heavy-Fill Concrete, Dirt &amp; Brick Roll-Offs</span>
+
+        <h1 class="hero-title">
+          Concrete, Dirt &amp; Heavy Debris Dumpster Rentals in Metro Detroit
+        </h1>
+
+        <p style="font-size:1.15rem; color:#e2e8f0; margin-bottom:25px;">
+          Tearing out a driveway, patio, sidewalk, retaining wall, or grading a yard? Rent heavy-duty 10-yard and 20-yard roll-off containers built specifically for dense masonry and fill material.
+        </p>
+
+        <ul class="hero-features">
+          <li>
+            <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
+            Hauls broken concrete, asphalt, brick, cinder block, rock &amp; clean fill dirt
+          </li>
+          <li>
+            <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
+            Flat-rate heavy-fill pricing starting at $525 with no surprise weight tickets
+          </li>
+          <li>
+            <div class="check-icon"><svg viewBox="0 0 32 32"><path d="M27 4l-15 15-7-7-5 5 12 12 20-20z"/></svg></div>
+            Same-day job-site delivery &amp; contractor swap-outs across Metro Detroit
+          </li>
+        </ul>
+
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="/book-now/" class="btn btn-green">Book Concrete Dumpster Online</a>
+          <a href="tel:888-870-9906" class="btn btn-red">Call (888) 870-9906</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="/assets/images/20230605_104913.webp" alt="Heavy-Duty Concrete Roll-Off Dumpster in Metro Detroit" loading="eager" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HEAVY-FILL SIZES & PRICING ==================== -->
+  <section class="pricing-section" id="pricing">
+    <div class="container" style="max-width: 980px;">
+      <div class="section-header">
+        <div class="section-subtitle">Heavy-Fill Container Options</div>
+        <h2 class="section-title">Flat-Rate Concrete &amp; Heavy Debris Pricing</h2>
+        <p style="font-size: 1.02rem; color: #475569; max-width: 740px; margin: 12px auto 0;">
+          Dense materials like broken concrete slabs, pavers, and wet soil weigh far more than household junk. Using a properly sized heavy-fill bin keeps your load DOT-legal and protects you from steep landfill overages.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 30px; margin-top: 35px;">
+        <!-- 10-Yard Heavy Fill -->
+        <div class="pricing-card popular-card">
+          <div class="popular-badge">Most Popular For Concrete</div>
+          <div class="pricing-card-header">
+            <h3 class="dumpster-size-title">10-Yard Hardfill Dumpster</h3>
+            <div class="price-box">
+              <span class="price-label">Starting At</span>
+              <span class="price-value">$525</span>
+            </div>
+          </div>
+          <div class="pricing-card-img">
+            <img src="/assets/images/dumpster-card-product.webp" alt="10-Yard Concrete & Hardfill Dumpster" loading="lazy" decoding="async">
+          </div>
+          <div class="pricing-card-body">
+            <div class="best-used-heading">Ideal For:</div>
+            <ul class="pricing-card-features">
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Sidewalk, porch &amp; patio tear-outs</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Brick, pavers, retaining walls &amp; stone</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Clean fill dirt, topsoil &amp; gravel removal</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Low side walls for easy wheelbarrow &amp; hand loading</li>
+            </ul>
+          </div>
+          <div class="pricing-card-footer">
+            <a href="/book-now/" class="btn btn-red btn-block">Reserve 10-Yard Hardfill</a>
+          </div>
+        </div>
+
+        <!-- 20-Yard Heavy Fill -->
+        <div class="pricing-card">
+          <div class="pricing-card-header">
+            <h3 class="dumpster-size-title">20-Yard Hardfill Dumpster</h3>
+            <div class="price-box">
+              <span class="price-label">Starting At</span>
+              <span class="price-value">$650</span>
+            </div>
+          </div>
+          <div class="pricing-card-img">
+            <img src="/assets/images/dumpster-card-product.webp" alt="20-Yard Concrete & Asphalt Dumpster" loading="lazy" decoding="async">
+          </div>
+          <div class="pricing-card-body">
+            <div class="best-used-heading">Ideal For:</div>
+            <ul class="pricing-card-features">
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Full concrete driveway &amp; garage slab replacements</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Asphalt driveway &amp; small parking lot tear-ups</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Larger foundation excavation &amp; masonry demo</li>
+              <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Wide rear doors for skid-steer or Bobcat loading</li>
+            </ul>
+          </div>
+          <div class="pricing-card-footer">
+            <a href="/book-now/" class="btn btn-outline btn-block">Reserve 20-Yard Hardfill</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACCEPTED HEAVY-FILL MATERIALS ==================== -->
+  <section class="seo-section" style="padding: 65px 0; background: #ffffff; border-top: 2px solid #e2e8f0;">
+    <div class="container" style="max-width: 1000px;">
+      <div class="section-header">
+        <div class="section-subtitle">Loading Guidelines</div>
+        <h2 class="section-title">What Can Go In A Clean Heavy-Fill Dumpster?</h2>
+        <p style="font-size: 1.02rem; color: #475569; max-width: 740px; margin: 12px auto 0;">
+          Keeping your load clean lets us route it to local Michigan concrete and aggregate recycling facilities, keeping your flat rate predictable.
+        </p>
+      </div>
+
+      <div class="allowed-prohibited-grid" style="margin-top: 30px;">
+        <div class="allowed-box">
+          <h3>Accepted Heavy-Fill Materials</h3>
+          <ul class="allowed-list">
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Broken concrete slabs, driveways, sidewalks &amp; footings</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Clean brick, cinder block, stone &amp; patio pavers</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Clean fill dirt, topsoil, rock &amp; gravel</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m140.204 130.267l-22.536-22.718c-4.667-4.705-12.265-4.736-16.97-.068L215.346 303.697l-59.792-60.277c-4.667-4.705-12.265-4.736-16.97-.069l-22.719 22.536c-4.705 4.667-4.736 12.265-.068 16.971l90.781 91.516c4.667 4.705 12.265 4.736 16.97.068l172.589-171.204c4.704-4.668 4.734-12.266.067-16.971z"/></svg> Broken asphalt &amp; blacktop tear-outs</li>
+          </ul>
+        </div>
+
+        <div class="prohibited-box">
+          <h3>Keep Out Of Clean Heavy-Fill Loads</h3>
+          <ul class="prohibited-list">
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m101.82 252.828l-22.627 22.627c-4.686 4.686-12.284 4.686-16.971 0L256 272.971l-62.222 62.222c-4.686 4.686-12.284 4.686-16.971 0l-22.627-22.627c-4.686-4.686-4.686-12.284 0-16.971L216.404 256l-62.222-62.222c-4.686-4.686-4.686-12.284 0-16.971l22.627-22.627c4.686-4.686 12.284-4.686 16.971 0L256 239.029l62.222-62.222c4.686-4.686 12.284-4.686 16.971 0l22.627 22.627c4.686 4.686 4.686 12.284 0 16.971L295.596 256l62.222 62.222c4.687 4.686 4.687 12.284.002 16.971z"/></svg> Household trash, furniture, plastic &amp; yard bags</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m101.82 252.828l-22.627 22.627c-4.686 4.686-12.284 4.686-16.971 0L256 272.971l-62.222 62.222c-4.686 4.686-12.284 4.686-16.971 0l-22.627-22.627c-4.686-4.686-4.686-12.284 0-16.971L216.404 256l-62.222-62.222c-4.686-4.686-4.686-12.284 0-16.971l22.627-22.627c4.686-4.686 12.284-4.686 16.971 0L256 239.029l62.222-62.222c4.686-4.686 12.284-4.686 16.971 0l22.627 22.627c4.686 4.686 4.686 12.284 0 16.971L295.596 256l62.222 62.222c4.687 4.686 4.687 12.284.002 16.971z"/></svg> Lumber, drywall, roofing shingles &amp; tree stumps</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m101.82 252.828l-22.627 22.627c-4.686 4.686-12.284 4.686-16.971 0L256 272.971l-62.222 62.222c-4.686 4.686-12.284 4.686-16.971 0l-22.627-22.627c-4.686-4.686-4.686-12.284 0-16.971L216.404 256l-62.222-62.222c-4.686-4.686-4.686-12.284 0-16.971l22.627-22.627c4.686-4.686 12.284-4.686 16.971 0L256 239.029l62.222-62.222c4.686-4.686 12.284-4.686 16.971 0l22.627 22.627c4.686 4.686 4.686 12.284 0 16.971L295.596 256l62.222 62.222c4.687 4.686 4.687 12.284.002 16.971z"/></svg> Wet concrete washout slurry or liquid paint</li>
+            <li><svg viewBox="0 0 512 512"><path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 48c110.532 0 200 89.451 200 200 0 110.532-89.451 200-200 200-110.532 0-200-89.451-200-200 0-110.532 89.451-200 200-200m101.82 252.828l-22.627 22.627c-4.686 4.686-12.284 4.686-16.971 0L256 272.971l-62.222 62.222c-4.686 4.686-12.284 4.686-16.971 0l-22.627-22.627c-4.686-4.686-4.686-12.284 0-16.971L216.404 256l-62.222-62.222c-4.686-4.686-4.686-12.284 0-16.971l22.627-22.627c4.686-4.686 12.284-4.686 16.971 0L256 239.029l62.222-62.222c4.686-4.686 12.284-4.686 16.971 0l22.627 22.627c4.686 4.686 4.686 12.284 0 16.971L295.596 256l62.222 62.222c4.687 4.686 4.687 12.284.002 16.971z"/></svg> Hazardous waste, tires, batteries &amp; contaminated soil</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQS ==================== -->
+  <section class="faq-section" style="padding: 75px 0; background-color: var(--bg-cream); border-top: 2px solid #e2e8f0;">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-header">
+        <div class="section-subtitle">Concrete &amp; Hardfill FAQs</div>
+        <h2 class="section-title">Concrete Dumpster Rental Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+        {faqSchema.map((faq) => (
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>{faq.question}</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>{faq.answer}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CITIES SERVED ==================== -->
+  <section style="padding: 60px 0; background: #ffffff; border-top: 1px solid #e2e8f0;">
+    <div class="container" style="max-width: 1000px; text-align: center;">
+      <div class="section-subtitle">Metro Detroit Coverage</div>
+      <h2 class="section-title" style="margin-bottom: 18px;">Concrete &amp; Dirt Dumpster Delivery Areas</h2>
+      <p style="color: #475569; max-width: 720px; margin: 0 auto 24px;">
+        We dispatch heavy-fill roll-off containers directly from our Northville yard across Wayne, Oakland, and Washtenaw counties:
+      </p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
+        {cities.map((c) => (
+          <a
+            href={`/service-areas/${c.slug}/`}
+            style="padding: 8px 14px; background: #f8fafc; border: 1.5px solid #0f172a; border-radius: 8px; color: #0f172a; font-weight: 700; font-size: 0.9rem; text-decoration: none;"
+          >
+            {c.cityName}, MI
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <TestimonialSlider />
+  <QuoteFormSection />
+</BaseLayout>
